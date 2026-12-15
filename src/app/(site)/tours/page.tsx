@@ -15,7 +15,7 @@ export default async function ToursPage() {
         eyebrow="Tour Packages"
         title="Journeys Across Bhutan"
         subtitle="Browse our full collection — from short cultural escapes to high-altitude Himalayan treks."
-        sidePhoto={{ src: "/banners/paro-taktsang.jpg", alt: "Paro Taktsang, the Tiger’s Nest Monastery, on its cliff" }}
+        image={{ _type: "image", src: "/banners/mountain-lake.jpg" }}
       />
       <Section className="!pt-14">
         {/* Suspense keeps this page static while the browser reads the search from the URL */}

@@ -1390,6 +1390,36 @@
             "url": "https://www.youtube.com/watch?v=f4QCosVUVcw"
           }
         ]
+      },
+      {
+        "_key": "8d144092b181",
+        "_type": "hotel",
+        "name": "COMO Uma Bhutan",
+        "place": "Paro and Punakha",
+        "description": "Two small hotels, one on a forested hill in Paro and one above the river in Punakha.",
+        "about": "COMO Uma has two hotels in Bhutan, and you can stay at both on one trip.\n\nCOMO Uma Paro is on a forested hillside above the Paro Valley, about 10 minutes’ drive from the airport. You can eat at Bukhari, a round restaurant with a traditional Bhutanese fireplace in the middle, then relax in the indoor pool or a hot stone bath.\n\nCOMO Uma Punakha is much smaller. It looks down over the river and rice terraces, and Punakha Dzong is about 20 minutes away by car. Punakha is lower and warmer than Paro, so it is a nice place to slow down.",
+        "features": [
+          "Two hotels that are easy to combine in one trip",
+          "Rooms and private villas",
+          "Valley views at both hotels",
+          "Bukhari restaurant in Paro",
+          "COMO Shambhala spa with hot stone baths",
+          "Indoor pool, yoga studio and gym in Paro"
+        ],
+        "videos": [
+          {
+            "_key": "c7c71ec05145",
+            "_type": "video",
+            "title": "My eye on Bhutan",
+            "url": "https://www.youtube.com/watch?v=T0kN8nWTgrk"
+          },
+          {
+            "_key": "fe9bf7f5d5db",
+            "_type": "video",
+            "title": "COMO Uma Bhutan",
+            "url": "https://www.youtube.com/watch?v=W5ccXHtmbUU"
+          }
+        ]
       }
     ]
   }
