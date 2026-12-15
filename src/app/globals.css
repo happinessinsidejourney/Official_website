@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { @apply text-brand-900 bg-white antialiased; }
+
+h1, h2, h3, h4 { @apply tracking-tight; }
+
+.container-wide { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+
+/* A wide strip of tall photo cards that slides sideways. */
+.container-strip { @apply mx-auto max-w-[100rem] px-6 sm:px-10 lg:px-12; }
+.photo-row { @apply relative flex snap-x snap-mandatory gap-6 overflow-x-auto [scrollbar-width:none]; }
+.photo-row::-webkit-scrollbar { display: none; }
+.photo-row > li { @apply aspect-[3/4] w-[85%] shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-3rem)/3)] xl:w-[calc((100%-4.5rem)/4)]; }
+.photo-row-label { @apply absolute left-5 top-5 flex items-center gap-2 bg-saffron-500 px-4 py-2 text-xs font-bold uppercase tracking-wider text-brand-900; }
+
+.btn { @apply inline-flex items-center justify-center font-medium rounded-full px-6 py-3 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2; }
+.btn-primary { @apply btn bg-saffron-500 text-brand-900 hover:bg-saffron-400 focus-visible:ring-saffron-400 shadow-soft; }
+.btn-ghost { @apply btn bg-white/10 text-white backdrop-blur border border-white/30 hover:bg-white/20; }
+.btn-outline { @apply btn border border-brand-700 text-brand-700 hover:bg-brand-700 hover:text-white; }
+
+.prose-brand :where(h2,h3) { @apply pt-4 font-display font-semibold text-brand-900; }
+.prose-brand :where(h2) { @apply text-2xl; }
+.prose-brand :where(h3) { @apply text-xl; }
+.prose-brand :where(p) { @apply text-brand-800/80 leading-relaxed; }
+.prose-brand :where(a) { @apply text-saffron-600 underline underline-offset-4; }
+.prose-brand :where(ul) { @apply list-disc pl-6 space-y-2 text-brand-800/80 marker:text-saffron-500; }
+.prose-brand :where(ol) { @apply list-decimal pl-6 space-y-2 text-brand-800/80 marker:font-semibold marker:text-saffron-600; }
+.prose-brand :where(h2,h3) { break-after: avoid; }
+.prose-brand :where(ul,ol,p) { break-inside: avoid; }
+.prose-brand :where(blockquote) { @apply border-l-4 border-saffron-400 pl-4 italic text-brand-700; }
+
+.fade-in { animation: fade-in .6s ease forwards; opacity: 0; }
+@keyframes fade-in { to { opacity: 1; transform: none; } from { opacity: 0; transform: translateY(8px); } }
+
+.kg-gradient { background: linear-gradient(180deg, rgba(0,0,0,0.0) 0%, rgba(0,0,0,0.65) 100%); }
+
+/* TripAdvisor's reviews widget, shown as a .photo-row: one plain white card per review. Their
+   stylesheet loads after ours and sets small fixed sizes, hence the !important. */
+.ta-reviews :is(div, dl, dt, dd, ul, li, span, a) { @apply !float-none !m-0 !h-auto !w-auto !max-w-none !overflow-visible !border-0 !bg-transparent !bg-none !p-0 !font-sans !text-white; }
+.ta-reviews .widSSPClickWrap { @apply !hidden; }
+.ta-reviews .widSSPBranding { @apply !mx-auto !w-fit !rounded-full !bg-white !px-5 !py-2 shadow-xl; }
+.ta-reviews .widSSPBranding img { @apply !h-6 !w-auto; }
+.ta-reviews .widSSPSummary a { @apply !no-underline; }
+.ta-reviews .widSSPH18 { @apply !mt-3 !text-center !text-lg !font-semibold; }
+.ta-reviews .widSSPH11 { @apply !text-center !text-sm !font-normal !text-brand-100; }
+.ta-reviews .widSSPOneReview { @apply !relative !mt-7; }
+.ta-reviews .widSSPBullet { @apply !flex !list-none !overflow-x-auto; }
+.ta-reviews .widSSPBullet > li { @apply !relative !isolate !flex !aspect-square !w-[85%] !flex-col !items-start !justify-end !gap-4 !overflow-hidden !rounded !bg-white !p-8 sm:!w-[calc((100%-1.5rem)/2)] lg:!w-[calc((100%-3rem)/3)] xl:!w-[calc((100%-4.5rem)/4)]; }
+.ta-reviews .widSSPBullet > li::before { content: "★  Guest review"; @apply absolute left-5 top-5 whitespace-pre bg-saffron-500 px-4 py-2 text-xs font-bold uppercase tracking-wider text-brand-900; }
+.ta-reviews .widSSPBullet > li::after { content: "\201D"; @apply absolute right-6 top-2 font-display text-[7rem] leading-none text-brand-100; }
+.ta-reviews .widSSPQuote { @apply !block !font-display !text-lg !font-medium !leading-relaxed !text-brand-900; }
+.ta-reviews .widSSPBullet a { @apply !inline-block !rounded-full !bg-saffron-500 !px-4 !py-1.5 !text-sm !font-semibold !text-brand-900 !no-underline transition-colors hover:!bg-saffron-400; }
+.ta-reviews .widSSPBullet a::before { content: "Read "; }
+.ta-reviews .widSSPAll { @apply !hidden; } /* the same two links are in our own buttons */

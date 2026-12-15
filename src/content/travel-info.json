@@ -1,0 +1,1543 @@
+[
+  {
+    "_id": "travelInfo",
+    "_type": "travelInfo",
+    "heading": "Before you come to Bhutan",
+    "heroImage": {
+      "_type": "image",
+      "src": "/banners/thimphu-morning.jpg"
+    },
+    "sections": [
+      {
+        "_key": "2ad8aed0de5e",
+        "title": "Visa",
+        "body": [
+          {
+            "_key": "e83f993b158b",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "798aca6169bc",
+                "_type": "span",
+                "marks": [],
+                "text": "Almost everyone needs a visa for Bhutan, and you have to get it before you travel. If you come with us, we can do this for you. Send us a copy of your passport and a recent passport photo, and we will apply for you and your group."
+              }
+            ]
+          },
+          {
+            "_key": "a43807424ad3",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "64f8116bb2b8",
+                "_type": "span",
+                "marks": [],
+                "text": "Please check your passport first. It must still be valid for six months after the day you leave Bhutan."
+              }
+            ]
+          },
+          {
+            "_key": "498c90219563",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "4e21b223bf1a",
+                "_type": "span",
+                "marks": [],
+                "text": "The visa application is USD 40 per person. You pay it once, and it is not refunded. You can stay for up to 90 days."
+              }
+            ]
+          },
+          {
+            "_key": "7b92845234d1",
+            "_type": "block",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "01bfab19d807",
+                "_type": "span",
+                "marks": [],
+                "text": "Doing it yourself"
+              }
+            ]
+          },
+          {
+            "_key": "1494b60b37ea",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [
+              {
+                "_key": "178c30d6067f",
+                "_type": "link",
+                "href": "https://immi.gov.bt/services/"
+              }
+            ],
+            "children": [
+              {
+                "_key": "f24a125dd5d6",
+                "_type": "span",
+                "marks": [],
+                "text": "You can also apply on your own, on the "
+              },
+              {
+                "_key": "13cf00e5a6e2",
+                "_type": "span",
+                "marks": [
+                  "178c30d6067f"
+                ],
+                "text": "Department of Immigration website"
+              },
+              {
+                "_key": "b02aba50b974",
+                "_type": "span",
+                "marks": [],
+                "text": ". You make an account, fill in your travel details, then pay the visa fee and the daily SDF for all your nights. If you pay by card, tell your bank first. Some banks block payments to Bhutan."
+              }
+            ]
+          },
+          {
+            "_key": "157d995d4fdd",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "daf937c74d85",
+                "_type": "span",
+                "marks": [],
+                "text": "The answer usually comes within five working days, but give it a full week to be safe. Your visa letter arrives by email. Print it or save it on your phone, and bring it with you."
+              }
+            ]
+          },
+          {
+            "_key": "6118987fb181",
+            "_type": "block",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "da020cd38307",
+                "_type": "span",
+                "marks": [],
+                "text": "Coming from India, Bangladesh or the Maldives"
+              }
+            ]
+          },
+          {
+            "_key": "c65dffc4adc3",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "fb567e82b45a",
+                "_type": "span",
+                "marks": [],
+                "text": "If you are Indian, you don’t need a visa, only a permit. Bring your passport or your voter ID card. Children under 18 can use a birth certificate, and must travel with a parent or guardian."
+              }
+            ]
+          },
+          {
+            "_key": "6d53994fa4fe",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "bdaeb73e2137",
+                "_type": "span",
+                "marks": [],
+                "text": "Guests from Bangladesh and the Maldives do need a visa, but can get it on arrival."
+              }
+            ]
+          },
+          {
+            "_key": "02b661a4a5b1",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "2cf05e3cd4bd",
+                "_type": "span",
+                "marks": [],
+                "text": "You can do all of this when you reach Bhutan, but the queue can be long. It is easier to apply before you come."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "46f233cf1a12",
+        "title": "The daily fee (SDF)",
+        "body": [
+          {
+            "_key": "38fc2dd3606c",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "3b0b74d04426",
+                "_type": "span",
+                "marks": [],
+                "text": "SDF stands for Sustainable Development Fee. Visitors pay it for every night they stay. The money goes to free healthcare and schools, and to looking after our forests and culture."
+              }
+            ]
+          },
+          {
+            "_key": "2369241f0c37",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "35c5ba765a69",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Most guests:"
+              },
+              {
+                "_key": "1db3248280b4",
+                "_type": "span",
+                "marks": [],
+                "text": " USD 100 a night for each adult"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_key": "3698bc2fb728",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "2dd9628f43fe",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Children aged 6 to 11:"
+              },
+              {
+                "_key": "1640ac85b538",
+                "_type": "span",
+                "marks": [],
+                "text": " USD 50 a night"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_key": "bfced0fb4f54",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "66eb09e921e6",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Children under 6:"
+              },
+              {
+                "_key": "def6bc5b394d",
+                "_type": "span",
+                "marks": [],
+                "text": " free"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_key": "39b205f6e91d",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "d4a5f3f47825",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Guests from India:"
+              },
+              {
+                "_key": "768cbab4b0fd",
+                "_type": "span",
+                "marks": [],
+                "text": " Nu. 1,200 a night for each adult (the same in rupees), and Nu. 600 for children aged 6 to 11"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_key": "182d3aab91e1",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "d758dd8a3dbf",
+                "_type": "span",
+                "marks": [],
+                "text": "Bangladesh has a lower rate too, but only for a limited number of guests, so ask us before you plan around it."
+              }
+            ]
+          },
+          {
+            "_key": "7360e1fa393c",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "17fbd252b348",
+                "_type": "span",
+                "marks": [],
+                "text": "If you leave earlier than planned, you can ask for the nights you did not use to be refunded."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "6bd6f4cbf9dd",
+        "title": "Getting here",
+        "body": [
+          {
+            "_key": "d8324dcceaee",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "743ecc7b2bdf",
+                "_type": "span",
+                "marks": [],
+                "text": "Try to get a window seat. Paro airport sits in a valley with high mountains all around, and it is known as one of the hardest airports in the world to land at. You can also come into Bhutan by road."
+              }
+            ]
+          },
+          {
+            "_key": "79857fbae5f7",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "f25d78bc0345",
+                "_type": "span",
+                "marks": [],
+                "text": "Only two airlines fly here."
+              }
+            ]
+          },
+          {
+            "_key": "1c064f609977",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [
+              {
+                "_key": "e35418c8ddd0",
+                "_type": "link",
+                "href": "https://drukair.com.bt/"
+              }
+            ],
+            "children": [
+              {
+                "_key": "aadc22a3bcb5",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Drukair"
+              },
+              {
+                "_key": "7ec4d9b210fa",
+                "_type": "span",
+                "marks": [],
+                "text": " is our national airline and has been flying since the 1980s. It comes from Bangkok, Delhi, Kolkata, Bagdogra, Gaya, Guwahati, Kathmandu, Dhaka, Singapore and Dubai. It also has small flights inside Bhutan, to Bumthang, Gelephu and Yonphula in the east. See "
+              },
+              {
+                "_key": "4cf4e0f89625",
+                "_type": "span",
+                "marks": [
+                  "e35418c8ddd0"
+                ],
+                "text": "drukair.com.bt"
+              },
+              {
+                "_key": "4e3e97037efb",
+                "_type": "span",
+                "marks": [],
+                "text": "."
+              }
+            ]
+          },
+          {
+            "_key": "08ca5f4a1459",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [
+              {
+                "_key": "1a081fab6111",
+                "_type": "link",
+                "href": "https://www.bhutanairlines.bt/"
+              }
+            ],
+            "children": [
+              {
+                "_key": "714e39aeb253",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Bhutan Airlines"
+              },
+              {
+                "_key": "7171d79590c9",
+                "_type": "span",
+                "marks": [],
+                "text": " is a private airline that started in 2013. It flies from Bangkok, Delhi, Kolkata, Gaya, Kathmandu, Mumbai and Bengaluru. See "
+              },
+              {
+                "_key": "7767e0c68785",
+                "_type": "span",
+                "marks": [
+                  "1a081fab6111"
+                ],
+                "text": "bhutanairlines.bt"
+              },
+              {
+                "_key": "1943d80bba3f",
+                "_type": "span",
+                "marks": [],
+                "text": "."
+              }
+            ]
+          },
+          {
+            "_key": "91b371454487",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "a920218cc80f",
+                "_type": "span",
+                "marks": [],
+                "text": "Flights change with the season, so please talk to us or the airline before you book anything else."
+              }
+            ]
+          },
+          {
+            "_key": "dd48cb719952",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "4def8f99ce67",
+                "_type": "span",
+                "marks": [],
+                "text": "Bad weather can also delay flights to Paro. If you are catching another flight home, leave plenty of time in between. A night in the city where you change planes is safest."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "bc62a2197441",
+        "title": "When to come",
+        "body": [
+          {
+            "_key": "64636713afe6",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "fa3b690f8d74",
+                "_type": "span",
+                "marks": [],
+                "text": "Most people come in spring or autumn, but every season has something."
+              }
+            ]
+          },
+          {
+            "_key": "2fe62853c4d6",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "452204efc2f5",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Spring (March to May)."
+              },
+              {
+                "_key": "7c59c01874b8",
+                "_type": "span",
+                "marks": [],
+                "text": " The rhododendrons and other flowers are out, and the days are getting warm."
+              }
+            ]
+          },
+          {
+            "_key": "fe28adc8da82",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "cf47da852fc7",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Summer (June to August)."
+              },
+              {
+                "_key": "3ff1376d15ba",
+                "_type": "span",
+                "marks": [],
+                "text": " This is the rainy season. The valleys are very green and there are fewer visitors, but clouds often hide the mountains and some roads can be slow."
+              }
+            ]
+          },
+          {
+            "_key": "4e04502a457d",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "ed21218e82fa",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Autumn (September to November)."
+              },
+              {
+                "_key": "942f166f314c",
+                "_type": "span",
+                "marks": [],
+                "text": " Once the rain stops, the sky is clear and the sun is out. It is a good time to see the high mountains."
+              }
+            ]
+          },
+          {
+            "_key": "cfd411367509",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "589160cfc860",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Winter (December to February)."
+              },
+              {
+                "_key": "f9896e1f1a08",
+                "_type": "span",
+                "marks": [],
+                "text": " Cold, but often dry and sunny. This is when the black-necked cranes stay in Phobjikha Valley."
+              }
+            ]
+          },
+          {
+            "_key": "d4393ce1d97d",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "10f165130cbf",
+                "_type": "span",
+                "marks": [],
+                "text": "Many of our big festivals are in spring and autumn. Hotels and flights fill up early, so book ahead if you want to see one."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "03db7ad1727d",
+        "title": "Weather and what to pack",
+        "body": [
+          {
+            "_key": "6e34679ff842",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "721c09581c63",
+                "_type": "span",
+                "marks": [],
+                "text": "It depends how high up you are. Summer days in Thimphu and Paro are mild, around 20 to 25°C. Winters are cold, and from December to February there can be snow on the high passes. The south is much warmer all year."
+              }
+            ]
+          },
+          {
+            "_key": "9dbc1ebc2630",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "44cec0ff397d",
+                "_type": "span",
+                "marks": [],
+                "text": "Bring layers, whatever month you come. It gets chilly once the sun goes down."
+              }
+            ]
+          },
+          {
+            "_key": "ee342d968847",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "8a8e33a8d7a5",
+                "_type": "span",
+                "marks": [],
+                "text": "A few things worth putting in your bag:"
+              }
+            ]
+          },
+          {
+            "_key": "0b63b6e596f7",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "09e867e3772b",
+                "_type": "span",
+                "marks": [],
+                "text": "Comfortable walking shoes that you have already worn in"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_key": "00fc09a6c69f",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "98a70943932e",
+                "_type": "span",
+                "marks": [],
+                "text": "A warm jacket, and a light rain jacket from June to September"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_key": "90e065208bb8",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "5a464666e5ea",
+                "_type": "span",
+                "marks": [],
+                "text": "Long trousers or a long skirt, and a top with sleeves, for temples"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_key": "854886461a55",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "3cc2f1908053",
+                "_type": "span",
+                "marks": [],
+                "text": "Socks, because you take your shoes off in temples and the floors are cold"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_key": "ae7d5ed9dc0a",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "3e38a6752217",
+                "_type": "span",
+                "marks": [],
+                "text": "Sunscreen, a hat and sunglasses. The sun is strong up here"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_key": "c11a0ad112c0",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "8a2b405bd764",
+                "_type": "span",
+                "marks": [],
+                "text": "Any medicine you take, in your hand luggage"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          }
+        ]
+      },
+      {
+        "_key": "73902e40559c",
+        "title": "Paying for your trip",
+        "body": [
+          {
+            "_key": "09ab3663b4bc",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "de7e88ecc871",
+                "_type": "span",
+                "marks": [],
+                "text": "Guests from India pay in rupees. Everyone else pays in US dollars. You can send a bank transfer or pay by card."
+              }
+            ]
+          },
+          {
+            "_key": "3d8c82547491",
+            "_type": "block",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "82503b0aec97",
+                "_type": "span",
+                "marks": [],
+                "text": "Bank transfer"
+              }
+            ]
+          },
+          {
+            "_key": "3915e7358bed",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "a42acf0f8ea8",
+                "_type": "span",
+                "marks": [],
+                "text": "We bank with Bhutan National Bank. We will send you our account name and number when you book. Your bank may also ask for these:"
+              }
+            ]
+          },
+          {
+            "_key": "d9d4b0cb5db1",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "eebcd7621295",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Bank address:"
+              },
+              {
+                "_key": "cfb14868e576",
+                "_type": "span",
+                "marks": [],
+                "text": " P.O. Box 439, GPO Building, Chang Lam, Thimphu, Bhutan"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_key": "57c890b929a5",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "8e2ac1145551",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "SWIFT code:"
+              },
+              {
+                "_key": "54d88cb12046",
+                "_type": "span",
+                "marks": [],
+                "text": " BNBTBTBT"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_key": "37a407d8378b",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "dbdd4b8e4b23",
+                "_type": "span",
+                "marks": [],
+                "text": "Bhutan National Bank does not charge for receiving the money, but your own bank might. It is worth asking them first."
+              }
+            ]
+          },
+          {
+            "_key": "90158be97df1",
+            "_type": "block",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "e48e47a2d794",
+                "_type": "span",
+                "marks": [],
+                "text": "Card"
+              }
+            ]
+          },
+          {
+            "_key": "3e0a823af73f",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "58411366c376",
+                "_type": "span",
+                "marks": [],
+                "text": "You can pay online with a credit or debit card. The bank adds 4.99% to the total for this. The rate can change, so check with us before you pay."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "af7b58870baf",
+        "title": "Money while you are here",
+        "body": [
+          {
+            "_key": "ff97f08d0cc2",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "608b74dc1606",
+                "_type": "span",
+                "marks": [],
+                "text": "Our money is called the ngultrum, written Nu. One ngultrum is worth the same as one Indian rupee, and rupees are widely accepted."
+              }
+            ]
+          },
+          {
+            "_key": "bcb298962d80",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "88712da92c3b",
+                "_type": "span",
+                "marks": [],
+                "text": "You can change money at Paro airport when you land, or at banks and bigger hotels in Thimphu. ATMs in the towns take Visa and Mastercard, and so do many hotels and bigger shops."
+              }
+            ]
+          },
+          {
+            "_key": "343d896ddfea",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "c153d23cfa27",
+                "_type": "span",
+                "marks": [],
+                "text": "Cards don’t always work, and small shops and villages often want cash. Please carry some with you, above all when you leave Thimphu and Paro."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "506768b1ed09",
+        "title": "Phone, internet and plugs",
+        "body": [
+          {
+            "_key": "e6fd2795cf28",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "b6385a178276",
+                "_type": "span",
+                "marks": [],
+                "text": "Most hotels have Wi-Fi, but it can be slow. For the road, get a tourist SIM card. You can buy one at Paro airport when you arrive, or in town. Bring your passport, and check that your phone is unlocked."
+              }
+            ]
+          },
+          {
+            "_key": "92f6260b27b5",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [
+              {
+                "_key": "66fa258d7bfa",
+                "_type": "link",
+                "href": "https://www.bt.bt/mobile/tourist-sim/"
+              }
+            ],
+            "children": [
+              {
+                "_key": "ce12530af5a1",
+                "_type": "span",
+                "marks": [],
+                "text": "There are two companies, Bhutan Telecom (B-Mobile) and TashiCell. At Bhutan Telecom, a tourist SIM costs from Nu. 200 for 1 GB to Nu. 1,100 for a week of unlimited data. They have an eSIM too. You can see the prices on "
+              },
+              {
+                "_key": "ef3e8e405ed9",
+                "_type": "span",
+                "marks": [
+                  "66fa258d7bfa"
+                ],
+                "text": "their website"
+              },
+              {
+                "_key": "04ec059e5e04",
+                "_type": "span",
+                "marks": [],
+                "text": "."
+              }
+            ]
+          },
+          {
+            "_key": "4f4ebc6c81bd",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "053110e11262",
+                "_type": "span",
+                "marks": [],
+                "text": "Don’t be surprised if you lose signal in the mountains."
+              }
+            ]
+          },
+          {
+            "_key": "cb717f1af2d4",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "f504a57a64d3",
+                "_type": "span",
+                "marks": [],
+                "text": "We use three kinds of plug: two round pins (type C), three round pins (type D) and the British one with three square pins (type G). A universal adapter is the easiest answer. The power is 230 volts."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "9641330484c4",
+        "title": "Getting around",
+        "body": [
+          {
+            "_key": "036d7ae99a3b",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "b78b8e76c5eb",
+                "_type": "span",
+                "marks": [],
+                "text": "You will have a private car and an experienced driver on all our tours. Visitors can’t rent a car and drive it themselves here, so this is how most people travel."
+              }
+            ]
+          },
+          {
+            "_key": "667429dbcb4f",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "b0ec367cec5d",
+                "_type": "span",
+                "marks": [],
+                "text": "Our roads are narrow and have a lot of bends, so a short distance on the map can still take a while. If you get car sick, bring something for it."
+              }
+            ]
+          },
+          {
+            "_key": "598f592161e4",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "2a806b1ebc53",
+                "_type": "span",
+                "marks": [],
+                "text": "From June to September, heavy rain can cause landslides and close a road for some time. If that happens, your plan may need to change a little."
+              }
+            ]
+          },
+          {
+            "_key": "5de12a133fce",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "57114120f012",
+                "_type": "span",
+                "marks": [],
+                "text": "You also need a licensed guide to travel around Bhutan and to go into the dzongs. We take care of that."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "bbbf39782b52",
+        "title": "Where you will stay",
+        "body": [
+          {
+            "_key": "fc51af17ddec",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "29e5d7f0bb13",
+                "_type": "span",
+                "marks": [],
+                "text": "It can be a small hotel with old Bhutanese character, or somewhere very comfortable like Six Senses or Amankora. There are also farmhouses where you stay with a family. Tell us what you like and how much you want to spend, and we will look for the right place."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "4f45154702e7",
+        "title": "Food and drink",
+        "body": [
+          {
+            "_key": "50bfe5dc450c",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "3097b323133f",
+                "_type": "span",
+                "marks": [],
+                "text": "You will eat a lot of rice here, often our own red rice. The dish everyone asks about is ema datshi, which is chillies cooked in cheese. For us, chilli is a vegetable and not a spice, so it can be very hot. Tell your guide if you want it mild."
+              }
+            ]
+          },
+          {
+            "_key": "d42373f33f9e",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "72eb0dca0afc",
+                "_type": "span",
+                "marks": [],
+                "text": "Try the momos (dumplings) and the buckwheat noodles from Bumthang. You may also be offered suja, our butter tea. It is salty, so don’t expect it to taste like the tea you know."
+              }
+            ]
+          },
+          {
+            "_key": "c136442eb7e6",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "280cb39560c1",
+                "_type": "span",
+                "marks": [],
+                "text": "If you are vegetarian, you will be fine. There are plenty of vegetable and cheese dishes. If you have an allergy, tell us before you come so we can let the hotels know."
+              }
+            ]
+          },
+          {
+            "_key": "e1c5958c326e",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "ed7f5701bb85",
+                "_type": "span",
+                "marks": [],
+                "text": "Please don’t drink water from the tap. Have boiled, filtered or bottled water."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "fd760a08e5f1",
+        "title": "Visiting temples",
+        "body": [
+          {
+            "_key": "a729185ce152",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "3da4eca9ce71",
+                "_type": "span",
+                "marks": [],
+                "text": "People come to our dzongs and temples to pray, so please dress modestly, with your shoulders and knees covered. Take off your hat and shoes before you go inside, and ask before you take a photo."
+              }
+            ]
+          },
+          {
+            "_key": "e11bad57a3d1",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "2070bbf14635",
+                "_type": "span",
+                "marks": [],
+                "text": "We walk clockwise around chortens (stupas) and prayer wheels. Don’t worry if you forget. Just follow the people in front of you."
+              }
+            ]
+          },
+          {
+            "_key": "6d47788088ee",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "b24b98eac17b",
+                "_type": "span",
+                "marks": [],
+                "text": "Most places are open from 9 am to 5 pm. Some are free, and some have an entrance fee."
+              }
+            ]
+          },
+          {
+            "_key": "f8bdf656692f",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "acf799b15200",
+                "_type": "span",
+                "marks": [],
+                "text": "We love and respect our King and the royal family very much, so please speak about them kindly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "865d05b800b8",
+        "title": "Health",
+        "body": [
+          {
+            "_key": "8cb5abc59395",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "e7c87fcaa265",
+                "_type": "span",
+                "marks": [],
+                "text": "See your doctor or a travel clinic about two months before you come, and ask which vaccines you need."
+              }
+            ]
+          },
+          {
+            "_key": "bf6672c5c111",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "2d199376f2b7",
+                "_type": "span",
+                "marks": [],
+                "text": "Thimphu and Paro are both above 2,000 metres, and Tiger’s Nest is at about 3,100. You may feel short of breath or get a headache at first. Take the first day slowly, drink lots of water and go easy on alcohol. If you feel worse, tell your guide straight away. If you have a heart or lung problem, ask your doctor before you book."
+              }
+            ]
+          },
+          {
+            "_key": "4ed57978c4c2",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "1c1f0937e0a3",
+                "_type": "span",
+                "marks": [],
+                "text": "The main hospital is in Thimphu. Outside the capital there is only basic care, and for something serious you may have to be flown to India or Thailand. Travel insurance is not required, but please get it, and check that it covers emergency evacuation. If you are trekking, check that it covers that too."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "8c7c0b19753f",
+        "title": "Staying safe",
+        "body": [
+          {
+            "_key": "a55e9b09d585",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "b70757cbd1ca",
+                "_type": "span",
+                "marks": [],
+                "text": "Bhutan is a very safe country, and there is little crime. Look after your things as you would at home."
+              }
+            ]
+          },
+          {
+            "_key": "9ac6ad38d210",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "15a9927e02eb",
+                "_type": "span",
+                "marks": [],
+                "text": "You will see street dogs. Most of them keep to themselves, but please don’t feed or touch them."
+              }
+            ]
+          },
+          {
+            "_key": "bdd3204b192a",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "9eae7239b188",
+                "_type": "span",
+                "marks": [],
+                "text": "Numbers to save in your phone:"
+              }
+            ]
+          },
+          {
+            "_key": "a00fa603e4f3",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "e418663711ad",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Ambulance:"
+              },
+              {
+                "_key": "2d32fc2452a1",
+                "_type": "span",
+                "marks": [],
+                "text": " 112"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_key": "98e53fd3d01c",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "fe625a6a0a9e",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Police:"
+              },
+              {
+                "_key": "9257bbaf874e",
+                "_type": "span",
+                "marks": [],
+                "text": " 113"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_key": "f205d691aaaa",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "efe18ec8e42c",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Fire:"
+              },
+              {
+                "_key": "058b79d74981",
+                "_type": "span",
+                "marks": [],
+                "text": " 110"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_key": "aafa66516f5e",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "7d340146f60b",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Department of Tourism:"
+              },
+              {
+                "_key": "61f04c5dc4ab",
+                "_type": "span",
+                "marks": [],
+                "text": " 2300 from inside Bhutan, or +975 17661974"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          }
+        ]
+      },
+      {
+        "_key": "ca79c9742c08",
+        "title": "What you can and can’t bring",
+        "body": [
+          {
+            "_key": "dad70d7388da",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "6359f7a817b7",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Drones."
+              },
+              {
+                "_key": "b9b9a6fa6069",
+                "_type": "span",
+                "marks": [],
+                "text": " Please leave yours at home. Tourists are generally not allowed to bring them."
+              }
+            ]
+          },
+          {
+            "_key": "b2c2bc4f20dd",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "67a579152611",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Cigarettes."
+              },
+              {
+                "_key": "373795c70837",
+                "_type": "span",
+                "marks": [],
+                "text": " You can bring a small amount for yourself, but you pay tax on it when you arrive. Keep the receipt with you. Don’t smoke near temples and dzongs."
+              }
+            ]
+          },
+          {
+            "_key": "ef9d7ab2b284",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "017b4e55d47f",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Cash."
+              },
+              {
+                "_key": "ee8ae69ce722",
+                "_type": "span",
+                "marks": [],
+                "text": " If you are carrying USD 10,000 or more, you have to declare it."
+              }
+            ]
+          },
+          {
+            "_key": "e6ae37fe519e",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "4fe8de1b4ebf",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Old things."
+              },
+              {
+                "_key": "1752ea7005b7",
+                "_type": "span",
+                "marks": [],
+                "text": " It is against the law to take antiques out of Bhutan. If you buy something that looks old, ask the shop for the right papers."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_key": "faf935f09a43",
+        "title": "Language, time and tips",
+        "body": [
+          {
+            "_key": "3197b67dfdc6",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "6462930c6557",
+                "_type": "span",
+                "marks": [],
+                "text": "Our language is Dzongkha, but English is taught in all our schools, so many people speak it. Start with “kuzuzangpo la”, which means hello. “Kadrinche la” means thank you."
+              }
+            ]
+          },
+          {
+            "_key": "3e3d5cdc16da",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "375311643af7",
+                "_type": "span",
+                "marks": [],
+                "text": "Bhutan is six hours ahead of GMT. That is half an hour ahead of India and one hour behind Bangkok."
+              }
+            ]
+          },
+          {
+            "_key": "60549cb30c28",
+            "_type": "block",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_key": "13c614a6d626",
+                "_type": "span",
+                "marks": [],
+                "text": "You don’t have to tip. If your guide and driver looked after you well and you want to thank them, they will be happy to have it. People usually do this at the end of the trip."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

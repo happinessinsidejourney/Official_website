@@ -1,0 +1,1396 @@
+[
+  {
+    "_id": "tour-bhutan-photography-tour",
+    "_type": "tour",
+    "title": "Bhutan Photography Tour",
+    "slug": {
+      "_type": "slug",
+      "current": "bhutan-photography-tour"
+    },
+    "category": "photography",
+    "featured": false,
+    "published": true,
+    "summary": "Snow peaks, masked dancers, cliffside monasteries and warm, welcoming faces, at a pace that suits your camera.",
+    "coverImage": {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-e656da9b09ae41c233a7602f13d2fcabe041e102-5712x3213-jpg"
+      },
+      "alt": "Golden rice terraces in Punakha with snow peaks behind"
+    },
+    "description": [
+      {
+        "_key": "3f7653fd1dad",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "baed06c908a1",
+            "_type": "span",
+            "marks": [],
+            "text": "A photography tour in Bhutan is more than taking pictures. You spend time inside a living culture, with wide mountain landscapes, colourful festivals and quiet everyday moments along the way. People are warm and welcoming, and that shows in the photos you take home."
+          }
+        ]
+      },
+      {
+        "_key": "1fc84a6566f1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "1e9577693aeb",
+            "_type": "span",
+            "marks": [],
+            "text": "Come for the photos, stay for the peace."
+          }
+        ]
+      },
+      {
+        "_key": "d32d24de46ae",
+        "_type": "block",
+        "style": "h3",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "dce2186d8d3c",
+            "_type": "span",
+            "marks": [],
+            "text": "What you can photograph"
+          }
+        ]
+      },
+      {
+        "_key": "1fa040b074d4",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "6214db5dae2d",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Landscapes:"
+          },
+          {
+            "_key": "be286d786dff",
+            "_type": "span",
+            "marks": [],
+            "text": " snow-capped peaks, green valleys, terraced rice fields and clear rivers. Paro Valley, Punakha and Phobjikha Valley are favourites."
+          }
+        ]
+      },
+      {
+        "_key": "94c46b3b5606",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "41f875b3c4f6",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Festivals:"
+          },
+          {
+            "_key": "f242f1dbb495",
+            "_type": "span",
+            "marks": [],
+            "text": " monks and masked dancers in bright costumes at a Tshechu, good for both portraits and action shots."
+          }
+        ]
+      },
+      {
+        "_key": "cae108389bdc",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "dcfc24795449",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Architecture:"
+          },
+          {
+            "_key": "120f55bf6e4a",
+            "_type": "span",
+            "marks": [],
+            "text": " great dzongs, temples and traditional farmhouses."
+          }
+        ]
+      },
+      {
+        "_key": "21427ce4137c",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "f3e3eb2f3922",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Daily life:"
+          },
+          {
+            "_key": "111f557d03f1",
+            "_type": "span",
+            "marks": [],
+            "text": " monks chanting, children playing, farmers at work. Many people are happy to have their portrait taken if you ask with respect."
+          }
+        ]
+      },
+      {
+        "_key": "bc43161fcde0",
+        "_type": "block",
+        "style": "h3",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "c53a18a7a834",
+            "_type": "span",
+            "marks": [],
+            "text": "Best months for photos"
+          }
+        ]
+      },
+      {
+        "_key": "44e44959cddd",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "34d097da6b47",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Spring (March to May):"
+          },
+          {
+            "_key": "860b2689215f",
+            "_type": "span",
+            "marks": [],
+            "text": " rhododendrons in bloom and clear skies."
+          }
+        ]
+      },
+      {
+        "_key": "9ba4bafc6d1d",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b10abb809c4f",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Autumn (September to November):"
+          },
+          {
+            "_key": "67d4044a0887",
+            "_type": "span",
+            "marks": [],
+            "text": " festivals, golden rice fields and crisp mountain views."
+          }
+        ]
+      },
+      {
+        "_key": "9d9668eed095",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "9701f6310973",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Winter (December to February):"
+          },
+          {
+            "_key": "fb63a1d68b96",
+            "_type": "span",
+            "marks": [],
+            "text": " beautiful light and fewer visitors, but colder days."
+          }
+        ]
+      },
+      {
+        "_key": "42e9553c4baf",
+        "_type": "block",
+        "style": "h3",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "a5e77f8c21d2",
+            "_type": "span",
+            "marks": [],
+            "text": "Where we can take you"
+          }
+        ]
+      },
+      {
+        "_key": "7fe9fde4eb38",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "e47add253d96",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Paro:"
+          },
+          {
+            "_key": "ab5ac50e66a6",
+            "_type": "span",
+            "marks": [],
+            "text": " Tiger’s Nest Monastery on its cliff."
+          }
+        ]
+      },
+      {
+        "_key": "a7caf48c518d",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "7fb1ed319546",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Thimphu:"
+          },
+          {
+            "_key": "e02e472c7347",
+            "_type": "span",
+            "marks": [],
+            "text": " local markets, and a mix of modern and traditional life."
+          }
+        ]
+      },
+      {
+        "_key": "5061b7811b11",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "f5e3d8a12faf",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Punakha:"
+          },
+          {
+            "_key": "779aa44d7778",
+            "_type": "span",
+            "marks": [],
+            "text": " the grand dzong where two rivers meet."
+          }
+        ]
+      },
+      {
+        "_key": "1cbbf090e044",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b3b0cb808f47",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Phobjikha Valley:"
+          },
+          {
+            "_key": "0d87afbbdab0",
+            "_type": "span",
+            "marks": [],
+            "text": " misty landscapes, and black-necked cranes in winter."
+          }
+        ]
+      },
+      {
+        "_key": "355bc8515da6",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "6a0f134a9598",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Bumthang:"
+          },
+          {
+            "_key": "b744faf3d7db",
+            "_type": "span",
+            "marks": [],
+            "text": " ancient temples and farm life."
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      "Tiger’s Nest Monastery",
+      "Masked dances, if you travel in festival season",
+      "Punakha Dzong, where two rivers meet",
+      "Misty mornings in Phobjikha Valley",
+      "Black-necked cranes in winter",
+      "Portraits and everyday village life"
+    ],
+    "destinations": [
+      "Paro",
+      "Thimphu",
+      "Punakha",
+      "Phobjikha Valley",
+      "Bumthang"
+    ],
+    "goodToKnow": [
+      "This tour is made to order. Tell us your dates and what you like to photograph, and we will plan the days around it.",
+      "Festival season is one of the best times for photography. Festival dates change every year, so ask us before you book flights.",
+      "Please ask before taking someone’s portrait.",
+      "Ask your guide before taking photos of rituals, or inside temples."
+    ],
+    "gallery": [
+      {
+        "_key": "d28f74d0514c",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-ea465b8c9dd661584de008c88bc4d6a1a3d6cd68-1000x1000-jpg"
+        },
+        "alt": "Portrait of a festival dancer wearing a golden crown"
+      },
+      {
+        "_key": "dd5718b57911",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-4787e09039a1bf82fc60ebe7522b08365dc91b24-2200x2075-jpg"
+        },
+        "alt": "Tiger’s Nest Monastery framed by dark branches"
+      },
+      {
+        "_key": "4ca4872e0220",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-95e99c7e86a324aba3f6cbf9e33301100ed8a898-1600x1600-jpg"
+        },
+        "alt": "Black-necked cranes in flight"
+      },
+      {
+        "_key": "c9a1810648e1",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-b8bd934c54a4cedf99f59e982c3f6d5ffd17e002-2200x1467-jpg"
+        },
+        "alt": "A festival dancer in an embroidered costume"
+      },
+      {
+        "_key": "d97bff429183",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-1ec956da025c231de644d0c56c614d74757b9573-1436x1752-jpg"
+        },
+        "alt": "Two monks crossing the courtyard of Gangtey Monastery"
+      },
+      {
+        "_key": "87498e112d12",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-f67d9b39f688961d38655311041cd0e9a20f0f7e-4032x2268-jpg"
+        },
+        "alt": "Gangtey Monastery in the mist above Phobjikha Valley"
+      }
+    ]
+  },
+  {
+    "_id": "tour-bhutan-honeymoon-tour",
+    "_type": "tour",
+    "title": "Bhutan Honeymoon Tour",
+    "slug": {
+      "_type": "slug",
+      "current": "bhutan-honeymoon-tour"
+    },
+    "category": "honeymoon",
+    "featured": false,
+    "published": true,
+    "summary": "Begin married life in the Land of Happiness, with quiet valleys, hot stone baths and dinner under the stars.",
+    "coverImage": {
+      "_type": "image",
+      "src": "/tours/honeymoon-dinner.jpg",
+      "alt": "A candlelit table for two by the river, facing Punakha Dzong at dusk"
+    },
+    "description": [
+      {
+        "_key": "135717dfd450",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "54694b4e05e2",
+            "_type": "span",
+            "marks": [],
+            "text": "Celebrate your new beginning in the Land of Happiness. Picture the two of you among Himalayan peaks, ancient monasteries and peaceful valleys, with time to slow down and enjoy it together."
+          }
+        ]
+      },
+      {
+        "_key": "fec1520de697",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "38716948f1a5",
+            "_type": "span",
+            "marks": [],
+            "text": "We plan each honeymoon around the couple. Yours can include a cosy luxury resort, a traditional hot stone bath, a private dinner under the stars and a blessing from monks for a happy married life."
+          }
+        ]
+      },
+      {
+        "_key": "362261639adb",
+        "_type": "block",
+        "style": "h3",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b163c68ff1ab",
+            "_type": "span",
+            "marks": [],
+            "text": "Romantic places to share"
+          }
+        ]
+      },
+      {
+        "_key": "9e1da8f49f8c",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "2f8fa4fc737c",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Paro:"
+          },
+          {
+            "_key": "a4b6c7c5619d",
+            "_type": "span",
+            "marks": [],
+            "text": " hike up to Tiger’s Nest Monastery together. It is a challenging walk, and the view is worth it."
+          }
+        ]
+      },
+      {
+        "_key": "7c06a04ec74f",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "5598ab1398e9",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Thimphu:"
+          },
+          {
+            "_key": "b0c966300776",
+            "_type": "span",
+            "marks": [],
+            "text": " stroll through the capital, stop at its cafes and enjoy a cultural performance."
+          }
+        ]
+      },
+      {
+        "_key": "1b34149f36f0",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "9872ec40143f",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Punakha:"
+          },
+          {
+            "_key": "4e072311f374",
+            "_type": "span",
+            "marks": [],
+            "text": " mild weather, a riverside picnic, a walk across the long suspension bridge, and Punakha Dzong as the backdrop for your honeymoon photos."
+          }
+        ]
+      },
+      {
+        "_key": "89863026a3f4",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "7fe3ba119fe4",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Phobjikha Valley:"
+          },
+          {
+            "_key": "a0ff1cff1d31",
+            "_type": "span",
+            "marks": [],
+            "text": " a wide, peaceful glacial valley with a scenic walk to Gangtey Monastery."
+          }
+        ]
+      },
+      {
+        "_key": "1c1592d54611",
+        "_type": "block",
+        "style": "h3",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "cbd4a754fa3d",
+            "_type": "span",
+            "marks": [],
+            "text": "Where you can stay"
+          }
+        ]
+      },
+      {
+        "_key": "64742587b5e3",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "2f41c88b5a7a",
+            "_type": "span",
+            "marks": [],
+            "text": "Choose a traditional Bhutanese resort or a 4 to 5 star hotel. Depending on where you stay, you can enjoy:"
+          }
+        ]
+      },
+      {
+        "_key": "fc4b3ec52f85",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "5448afcaeef8",
+            "_type": "span",
+            "marks": [],
+            "text": "A hot stone bath in your room"
+          }
+        ]
+      },
+      {
+        "_key": "3a447bb125a9",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "1584fcfc2005",
+            "_type": "span",
+            "marks": [],
+            "text": "Spa treatments for couples"
+          }
+        ]
+      },
+      {
+        "_key": "7fcaffb6c301",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b8b5517aab79",
+            "_type": "span",
+            "marks": [],
+            "text": "Candlelight dinners under the stars"
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      "A blessing from monks for your married life",
+      "Private dinner under the stars",
+      "Traditional hot stone bath",
+      "Hike to Tiger’s Nest Monastery",
+      "Riverside picnic in Punakha",
+      "Quiet walks in Phobjikha Valley"
+    ],
+    "destinations": [
+      "Paro",
+      "Thimphu",
+      "Punakha",
+      "Phobjikha Valley"
+    ],
+    "goodToKnow": [
+      "This tour is made to order. Tell us your dates and the kind of hotel you like, and we will plan the rest with you.",
+      "Let us know early if you would like a monk’s blessing, a private dinner or spa time, so we can arrange it.",
+      "Dress neatly, and cover your shoulders and knees in dzongs and temples."
+    ],
+    "gallery": [
+      {
+        "_key": "e89d308acf8c",
+        "_type": "image",
+        "src": "/tours/honeymoon-dinner.jpg",
+        "alt": "A candlelit table for two by the river, facing Punakha Dzong at dusk"
+      },
+      {
+        "_key": "3cca8db00b8b",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-99e9a85c5133e200923384511efd1f66d384523a-4032x2268-jpg"
+        },
+        "alt": "Punakha Dzong with jacaranda trees in bloom"
+      },
+      {
+        "_key": "f0e6fa4933ad",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-b9da08dfa1182b15432e73d1822b7b8e2b38dc0a-3213x5712-jpg"
+        },
+        "alt": "Tiger’s Nest Monastery on its cliff"
+      },
+      {
+        "_key": "5b761e1d9a6e",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-00532ee3b66d4336f9df15c86e5c1738d847eb33-3060x4080-jpg"
+        },
+        "alt": "Punakha Suspension Bridge hung with prayer flags"
+      },
+      {
+        "_key": "1bff8fed0c30",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-e78782495f18592aeb2306f852bec8d6b7c3746b-3024x4032-jpg"
+        },
+        "alt": "A wooden walkway across a green valley"
+      },
+      {
+        "_key": "587e8c6183b8",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-e37faf5538fd34c4bedec44d2e6b01039d316f15-5712x3213-jpg"
+        },
+        "alt": "The chortens of Dochula Pass with mountains behind"
+      }
+    ]
+  },
+  {
+    "_id": "tour-bhutan-luxury-tour",
+    "_type": "tour",
+    "title": "Bhutan Luxury Tour",
+    "slug": {
+      "_type": "slug",
+      "current": "bhutan-luxury-tour"
+    },
+    "category": "luxury",
+    "featured": false,
+    "published": true,
+    "summary": "Bhutan in comfort, with fine hotels, your own guide and driver, hot stone baths and plenty of time to rest.",
+    "coverImage": {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-310a12c9db3ae4c002553b0c36f231860c91973f-4032x2268-jpg"
+      },
+      "alt": "Punakha Dzong lit up at dusk beside the river"
+    },
+    "description": [
+      {
+        "_key": "0464fbc30997",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "40bd4b25942b",
+            "_type": "span",
+            "marks": [],
+            "text": "See the best of Bhutan without the rush. You stay in the country’s finest hotels, travel in a private vehicle, and set the pace each day with your own guide."
+          }
+        ]
+      },
+      {
+        "_key": "919d348e07df",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "f9454dda22a3",
+            "_type": "span",
+            "marks": [],
+            "text": "There is time for the great dzongs and monasteries, and time to do nothing at all. After a day out, come back to a hot stone bath, a quiet dinner and a view of the valley."
+          }
+        ]
+      },
+      {
+        "_key": "15e5403ae68f",
+        "_type": "block",
+        "style": "h3",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "43c8b18fbf66",
+            "_type": "span",
+            "marks": [],
+            "text": "Comforts along the way"
+          }
+        ]
+      },
+      {
+        "_key": "157ff4086a72",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "97e2ec48832c",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Where you stay:"
+          },
+          {
+            "_key": "93a12d08208f",
+            "_type": "span",
+            "marks": [],
+            "text": " 4 to 5 star hotels and traditional Bhutanese resorts, chosen to suit your taste."
+          }
+        ]
+      },
+      {
+        "_key": "ae333991ed6d",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "e961a5a73a64",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "How you travel:"
+          },
+          {
+            "_key": "d671b9111a79",
+            "_type": "span",
+            "marks": [],
+            "text": " a private vehicle with an experienced driver, and an English-speaking guide."
+          }
+        ]
+      },
+      {
+        "_key": "76fbbc369880",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "78cdd7ab2c5c",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Time to relax:"
+          },
+          {
+            "_key": "5ad6c28914f3",
+            "_type": "span",
+            "marks": [],
+            "text": " traditional hot stone baths and spa treatments."
+          }
+        ]
+      },
+      {
+        "_key": "5ca6118dedfb",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "f4dbe2ff803d",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Special evenings:"
+          },
+          {
+            "_key": "ff282d816808",
+            "_type": "span",
+            "marks": [],
+            "text": " a private dinner under the stars, or a table by the river."
+          }
+        ]
+      },
+      {
+        "_key": "d008ba75613a",
+        "_type": "block",
+        "style": "h3",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "8d20cc6c8f2c",
+            "_type": "span",
+            "marks": [],
+            "text": "Places to enjoy"
+          }
+        ]
+      },
+      {
+        "_key": "483d6c2cb527",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ac014163237f",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Paro:"
+          },
+          {
+            "_key": "9a14dfd9ea63",
+            "_type": "span",
+            "marks": [],
+            "text": " the hike to Tiger’s Nest Monastery, followed by a hot stone bath."
+          }
+        ]
+      },
+      {
+        "_key": "1b405ed16a81",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "dd7fd53ad86c",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Thimphu:"
+          },
+          {
+            "_key": "f76b269c09e2",
+            "_type": "span",
+            "marks": [],
+            "text": " the capital’s temples, crafts and cafes."
+          }
+        ]
+      },
+      {
+        "_key": "9db6edcf988c",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "9413dbe792d7",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Punakha:"
+          },
+          {
+            "_key": "69eba22899fd",
+            "_type": "span",
+            "marks": [],
+            "text": " the grand dzong where two rivers meet, in a warm, green valley."
+          }
+        ]
+      },
+      {
+        "_key": "a8f1243f4797",
+        "_type": "block",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "c959eaac395b",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ],
+            "text": "Phobjikha Valley:"
+          },
+          {
+            "_key": "7853e43b30f2",
+            "_type": "span",
+            "marks": [],
+            "text": " wide open views, quiet walks and Gangtey Monastery."
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      "Stays in 4 to 5 star hotels",
+      "Private vehicle, driver and guide",
+      "Traditional hot stone bath",
+      "Private dinner under the stars",
+      "Hike to Tiger’s Nest Monastery",
+      "Quiet walks in Phobjikha Valley"
+    ],
+    "destinations": [
+      "Paro",
+      "Thimphu",
+      "Punakha",
+      "Phobjikha Valley"
+    ],
+    "goodToKnow": [
+      "This tour is made to order. Tell us your dates and the kind of hotel you like, and we will plan the days with you.",
+      "The best hotels fill early in spring and autumn, so plan well ahead.",
+      "Let us know early if you would like spa time or a private dinner, so we can arrange it.",
+      "Dress neatly, and cover your shoulders and knees in dzongs and temples."
+    ],
+    "gallery": [
+      {
+        "_key": "050fe8126a89",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-310a12c9db3ae4c002553b0c36f231860c91973f-4032x2268-jpg"
+        },
+        "alt": "Punakha Dzong lit up at dusk beside the river"
+      },
+      {
+        "_key": "57991d7cff69",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-b9da08dfa1182b15432e73d1822b7b8e2b38dc0a-3213x5712-jpg"
+        },
+        "alt": "Tiger’s Nest Monastery on its cliff"
+      },
+      {
+        "_key": "59b9007558d9",
+        "_type": "image",
+        "src": "/tours/honeymoon-dinner.jpg",
+        "alt": "A candlelit table for two by the river, facing Punakha Dzong at dusk"
+      },
+      {
+        "_key": "69099575c9d0",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-e37faf5538fd34c4bedec44d2e6b01039d316f15-5712x3213-jpg"
+        },
+        "alt": "The chortens of Dochula Pass with mountains behind"
+      },
+      {
+        "_key": "e22013f0443e",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-02891fe16babb3bf1be37fe31c5818529cada452-3212x4494-jpg"
+        },
+        "alt": "Khamsum Yulley Chorten in Punakha, seen through a doorway"
+      },
+      {
+        "_key": "bf2c0e6b0db6",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-f67d9b39f688961d38655311041cd0e9a20f0f7e-4032x2268-jpg"
+        },
+        "alt": "Gangtey Monastery in the mist above Phobjikha Valley"
+      }
+    ],
+    "hotels": [
+      {
+        "_key": "091c9912c512",
+        "_type": "hotel",
+        "name": "Six Senses Bhutan",
+        "place": "Thimphu, Paro, Punakha, Gangtey and Bumthang",
+        "description": "Five lodges in five valleys, so you can travel from one to the next.",
+        "about": "Six Senses Bhutan is five lodges, not one. They are in Thimphu, Paro, Punakha, Gangtey and Bumthang, so you can travel from valley to valley and stay with the same hosts all the way.\n\nEach lodge has its own character. The Paro lodge is known as Stone Ruins, and the Thimphu lodge sits on a hill above the capital.",
+        "features": [
+          "82 rooms across the five lodges",
+          "A spa at every lodge",
+          "Suites and villas to choose from",
+          "Yoga and meditation",
+          "Easy to combine several lodges in one trip"
+        ],
+        "videos": [
+          {
+            "_key": "27046c3e66a4",
+            "_type": "video",
+            "title": "A look at the five lodges",
+            "url": "https://www.youtube.com/watch?v=RBllYIvVjPM"
+          }
+        ]
+      },
+      {
+        "_key": "e00de052502c",
+        "_type": "hotel",
+        "name": "Amankora",
+        "place": "Paro, Thimphu, Punakha, Gangtey and Bumthang",
+        "description": "Five small lodges, each in its own valley, made for a slow journey through Bhutan.",
+        "about": "Amankora is a journey through five lodges in five valleys. You can stay in two lodges on a short trip, or visit all five on a longer one.\n\nThe Paro lodge hides in a pine forest, within reach of Tiger’s Nest. The Punakha lodge is set in a farmhouse about 300 years old. In Gangtey, the suites look over the Phobjikha Valley and its monastery. The Bumthang lodge stands beside Wangdicholing Palace.",
+        "features": [
+          "Suites with a king-size bed, wood-burning stove and large bathtub",
+          "A spa at each lodge",
+          "Hot stone baths in river-stone heated water",
+          "Morning yoga",
+          "Outdoor swimming pool at the Punakha lodge",
+          "Bhutanese, Western and Indian dishes"
+        ],
+        "videos": [
+          {
+            "_key": "7b8c136f42c4",
+            "_type": "video",
+            "title": "Amankora, all lodges",
+            "url": "https://www.youtube.com/watch?v=TNFbaVfRo8o"
+          },
+          {
+            "_key": "e995bca26ccd",
+            "_type": "video",
+            "title": "Paro Lodge",
+            "url": "https://www.youtube.com/watch?v=sffP7ypC1vk"
+          },
+          {
+            "_key": "74dc1353b877",
+            "_type": "video",
+            "title": "Thimphu Lodge",
+            "url": "https://www.youtube.com/watch?v=jnofVtHt2UQ"
+          },
+          {
+            "_key": "2160f872b594",
+            "_type": "video",
+            "title": "Punakha Lodge",
+            "url": "https://www.youtube.com/watch?v=GW3vKPH3Xdg"
+          },
+          {
+            "_key": "91a6a663283f",
+            "_type": "video",
+            "title": "Gangtey Lodge",
+            "url": "https://www.youtube.com/watch?v=74Y2aGOA6gI"
+          },
+          {
+            "_key": "1dca44e8d086",
+            "_type": "video",
+            "title": "Bumthang Lodge",
+            "url": "https://www.youtube.com/watch?v=DMr9n7cUQJM"
+          }
+        ]
+      },
+      {
+        "_key": "0b45dd107322",
+        "_type": "hotel",
+        "name": "Bhutan Spirit Sanctuary",
+        "place": "Paro",
+        "description": "A quiet retreat in the hills above Paro.",
+        "about": "Bhutan Spirit Sanctuary is a quiet wellness retreat in the Neyphu Valley, about 15 minutes’ drive from Paro airport.\n\nWellness here follows traditional Bhutanese medicine. Your stay begins with a talk with one of the in-house traditional doctors, who suggests herbal treatments for you. Meals use seasonal food, much of it from the sanctuary’s own gardens.",
+        "features": [
+          "Rooms with a private balcony or terrace over the valley",
+          "Wellness treatments and meals are part of the stay",
+          "Herbal hot stone baths and massages",
+          "Heated indoor pool, saunas and steam rooms",
+          "Yoga, meditation and sound healing",
+          "Bhutanese cooking class"
+        ],
+        "videos": [
+          {
+            "_key": "1af291b0f18d",
+            "_type": "video",
+            "title": "Life at the sanctuary",
+            "url": "https://www.youtube.com/watch?v=HQOpKKlyi6I"
+          },
+          {
+            "_key": "c4fb93c481aa",
+            "_type": "video",
+            "title": "Welcome to the sanctuary",
+            "url": "https://www.youtube.com/watch?v=mncoEx5nwes"
+          }
+        ]
+      },
+      {
+        "_key": "d0248cdba039",
+        "_type": "hotel",
+        "name": "Pemako",
+        "place": "Thimphu and Punakha",
+        "description": "A hotel inspired by Bhutan’s dzongs in the capital, and tented villas with private pools by the river in Punakha.",
+        "about": "Pemako has two very different hotels, one in Thimphu and one in Punakha. The name means “hidden lotus-shaped land”.\n\nPemako Thimphu is in the capital, in a building inspired by Bhutan’s dzongs. Pemako Punakha is a tented retreat by the Mo Chhu river, where each villa has its own pool.",
+        "features": [
+          "City hotel in Thimphu",
+          "Tented villas with private pools in Punakha",
+          "Lotus Realm spa, inspired by traditional Bhutanese medicine",
+          "Farm-to-table meals from the Punakha valley",
+          "Easy to combine both hotels in one trip"
+        ],
+        "videos": [
+          {
+            "_key": "73746d0afe70",
+            "_type": "video",
+            "title": "Pemako Punakha",
+            "url": "https://www.youtube.com/watch?v=5thDEn8Gy_g"
+          },
+          {
+            "_key": "de62830e54df",
+            "_type": "video",
+            "title": "Pemako Thimphu",
+            "url": "https://www.youtube.com/watch?v=JKA6U9Ykzcw"
+          }
+        ]
+      },
+      {
+        "_key": "26165df6ccab",
+        "_type": "hotel",
+        "name": "Le Méridien Paro, Riverfront",
+        "place": "Paro",
+        "description": "On the edge of the Paro river, about 10 minutes from the airport.",
+        "about": "Le Méridien Paro, Riverfront stands at the edge of the Paro river, about 10 minutes from the international airport. It is a comfortable place to begin or end your trip.\n\nRinpung Dzong and Paro town are a short drive away.",
+        "features": [
+          "59 rooms",
+          "Riverside setting",
+          "Restaurants and a cafe",
+          "Explore Spa with treatment rooms, sauna and steam room",
+          "Swimming pool",
+          "Close to the airport"
+        ],
+        "videos": [
+          {
+            "_key": "a9988ff91b10",
+            "_type": "video",
+            "title": "A quick look at the hotel",
+            "url": "https://www.youtube.com/watch?v=L4g_hQQfYjI"
+          }
+        ]
+      },
+      {
+        "_key": "80e995730b64",
+        "_type": "hotel",
+        "name": "Le Méridien Thimphu",
+        "place": "Thimphu",
+        "description": "In the centre of the capital, a short walk from the shops and the Memorial Chorten.",
+        "about": "Le Méridien Thimphu is in the middle of the capital. Shops, cafes and the Memorial Chorten are within walking distance, and Tashichho Dzong is a short drive away.\n\nIt suits guests who like to step out and explore the city on foot.",
+        "features": [
+          "City-centre location",
+          "Restaurants, including Pan-Asian food at Sese Shamu",
+          "Explore Spa",
+          "Walking distance to the Memorial Chorten"
+        ],
+        "videos": [
+          {
+            "_key": "2221f58820af",
+            "_type": "video",
+            "title": "Virtual tour of the hotel",
+            "url": "https://www.youtube.com/watch?v=OZRM0tRxpAc"
+          }
+        ]
+      },
+      {
+        "_key": "463e650546cb",
+        "_type": "hotel",
+        "name": "&Beyond Punakha River Lodge",
+        "place": "Punakha",
+        "description": "A small lodge of tented suites and villas in the Punakha valley.",
+        "about": "This small lodge sits beside the Mo Chhu river, among rice fields and forest. It has only six canvas and wood suites, plus a private River House and a Family Suite, so it always feels calm.\n\nDays can be as active or as slow as you like, from river trips and temple walks to lunch under the orange trees.",
+        "features": [
+          "Six suites, a River House and a Family Suite",
+          "Right beside the river",
+          "Spa and traditional hot stone bath",
+          "Yoga",
+          "River trips and walks through the rice terraces",
+          "Walks to hilltop temples"
+        ],
+        "videos": [
+          {
+            "_key": "7c783a96e259",
+            "_type": "video",
+            "title": "A look at the lodge",
+            "url": "https://www.youtube.com/watch?v=j0q_sihQcA0"
+          }
+        ]
+      },
+      {
+        "_key": "e9927fc05670",
+        "_type": "hotel",
+        "name": "Gangtey Lodge",
+        "place": "Phobjikha Valley",
+        "description": "A peaceful country lodge in the valley where black-necked cranes spend the winter.",
+        "about": "Gangtey Lodge is high above the Phobjikha Valley, with wide views of the monastery, farmhouses and pine forest. In winter, black-necked cranes stay in the valley below.\n\nInside, there are big stone fireplaces, soft sofas and murals by local artists. After a walk, you can have a massage by the fire in your own suite.",
+        "features": [
+          "Views over the valley and the old monastery",
+          "Traditional hot stone bath",
+          "Fireside massage in your suite",
+          "Private dinners in the Woodshed",
+          "Walking trails and mountain bikes",
+          "Visits to the monastery nearby"
+        ],
+        "videos": [
+          {
+            "_key": "545cc1b21d31",
+            "_type": "video",
+            "title": "Happiness is Bhutan, a short film",
+            "url": "https://www.youtube.com/watch?v=Zs6qqIToMGs"
+          },
+          {
+            "_key": "a72765a6c0f8",
+            "_type": "video",
+            "title": "A look at Gangtey Lodge",
+            "url": "https://www.youtube.com/watch?v=Pb7YZJK0UfQ"
+          }
+        ]
+      },
+      {
+        "_key": "798e3ad07de7",
+        "_type": "hotel",
+        "name": "Zhiwa Ling Heritage",
+        "place": "Paro",
+        "description": "Just outside Paro town, close to Tiger’s Nest Monastery.",
+        "about": "Zhiwa Ling Heritage is built in traditional Bhutanese style, with gardens and forest around it. The centre of Paro and the start of the Tiger’s Nest walk are both a few minutes’ drive away.\n\nThe hotel grows vegetables in its own garden, and you can try Bhutanese dishes such as ema datshi, made with chilli and cheese.",
+        "features": [
+          "45 suites",
+          "Close to the start of the Tiger’s Nest walk",
+          "Menlha Spa and outdoor hot stone bath",
+          "Two restaurants and the Mad Monk Bar",
+          "Yoga on the terrace",
+          "Archery and darts demonstrations"
+        ],
+        "videos": [
+          {
+            "_key": "164dd69143ac",
+            "_type": "video",
+            "title": "A look at the hotel",
+            "url": "https://www.youtube.com/watch?v=86pGevChStE"
+          }
+        ]
+      },
+      {
+        "_key": "ce274139ee9b",
+        "_type": "hotel",
+        "name": "Naksel Boutique Hotel & Spa",
+        "place": "Ngoba Village, Paro",
+        "description": "A quiet hotel at the edge of the forest, with views of Mount Jomolhari and Tiger’s Nest.",
+        "about": "Naksel means “forest” in Dzongkha, and the hotel stands right at the edge of one. It is high above the Paro Valley, about 30 minutes’ drive from Paro airport.\n\nThe main lodge and cottages are built in traditional Bhutanese style, with hand-carved wood, stone and mud-brick walls. On a clear day you can see Mount Jomolhari and Tiger’s Nest Monastery. In the evening, you can sit by the indoor fireplace or enjoy a herbal hot stone bath at the spa.",
+        "features": [
+          "Views of Mount Jomolhari and Tiger’s Nest",
+          "Rooms, cottages and suites in Bhutanese style",
+          "Heated floors",
+          "Menchu Himalayan Herbal Spa with hot stone bath",
+          "Olive Restaurant with Bhutanese, Indian, Asian and Western food",
+          "Indoor fireplace and Chabchu Bar"
+        ],
+        "videos": [
+          {
+            "_key": "0ec33f970f90",
+            "_type": "video",
+            "title": "A look at the hotel",
+            "url": "https://www.youtube.com/watch?v=f4QCosVUVcw"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1890 @@
+[
+  {
+    "_id": "tour-jomolhari-trek",
+    "_type": "tour",
+    "title": "Jomolhari Trek",
+    "slug": {
+      "_type": "slug",
+      "current": "jomolhari-trek"
+    },
+    "category": "trekking",
+    "durationDays": 13,
+    "durationNights": 12,
+    "featured": false,
+    "published": true,
+    "summary": "Seven days on the trail to the foot of sacred Mount Jomolhari, over two high passes and past yak herders’ camps.",
+    "coverImage": {
+      "_type": "image",
+      "src": "/treks/jomolhari.jpg",
+      "alt": "Trekkers looking up at snow-covered Mount Jomolhari"
+    },
+    "description": [
+      {
+        "_key": "0e425e8d612b",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "4e133ab1066a",
+            "_type": "span",
+            "marks": [],
+            "text": "Jomolhari is one of Bhutan’s highest and most sacred mountains, and this trek brings you right to its foot. You walk through rhododendron and bamboo forest, past highland villages, and over two high passes between the peaks."
+          }
+        ]
+      },
+      {
+        "_key": "60c09ed3a126",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b5c21bfd989a",
+            "_type": "span",
+            "marks": [],
+            "text": "It is a demanding route with long days and basic campsites, and one of the finest mountain walks in the country. Sightseeing in Paro, Thimphu and Punakha completes the trip."
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      "Jangothang, the camp below Mount Jomolhari",
+      "The twin lakes of Tshophu",
+      "Two high passes, Nyele La and Yeli La",
+      "Time with highland herding families",
+      "Hike to Tiger’s Nest Monastery",
+      "Punakha Dzong and the Dochula Pass"
+    ],
+    "destinations": [
+      "Paro",
+      "Jangothang",
+      "Lingshi",
+      "Thimphu",
+      "Punakha"
+    ],
+    "itineraries": [
+      {
+        "_key": "05a49b545c07",
+        "days": 13,
+        "nights": 12,
+        "plan": [
+          {
+            "_key": "c0871519a863",
+            "title": "Arrive in Paro",
+            "summary": "Your guide meets you at the airport. A gentle first day helps you get used to the altitude.",
+            "stops": [
+              {
+                "_key": "967de1d52f98",
+                "name": "Lunch in Paro town"
+              },
+              {
+                "_key": "2e89d40b3a2f",
+                "name": "National Museum",
+                "note": "Masks, thangka paintings and textiles from across Bhutan"
+              },
+              {
+                "_key": "f0377ecd521e",
+                "name": "Rinpung Dzong",
+                "note": "Paro’s great fortress, home to monks and the valley’s administration"
+              },
+              {
+                "_key": "c127fb1e5c3b",
+                "name": "Kyichu Lhakhang",
+                "note": "One of the oldest temples in Bhutan"
+              }
+            ],
+            "stay": "Hotel in Paro",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-8ef07d4d25412ab163f9c73ff9d1d066c2a80359-4032x2268-jpg"
+              },
+              "alt": "Paro valley and airport"
+            }
+          },
+          {
+            "_key": "c800907f0d9e",
+            "title": "Tiger’s Nest",
+            "summary": "A classic walk, and good preparation for the trek ahead.",
+            "stops": [
+              {
+                "_key": "9ffbceeb0800",
+                "name": "Hike to Tiger’s Nest (Paro Taktsang)",
+                "note": "Bhutan’s best-known monastery, built into the cliff face"
+              },
+              {
+                "_key": "3fb0efef18fd",
+                "name": "Traditional hot stone bath",
+                "note": "River stones heated in a fire warm the water"
+              },
+              {
+                "_key": "c136e8c914a8",
+                "name": "Stroll through Paro town"
+              }
+            ],
+            "stay": "Hotel in Paro",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-b9da08dfa1182b15432e73d1822b7b8e2b38dc0a-3213x5712-jpg"
+              },
+              "alt": "Tiger’s Nest Monastery on its cliff"
+            }
+          },
+          {
+            "_key": "91f5148fe206",
+            "title": "Trek day 1: Sharna to Soe Thangthangkha",
+            "summary": "Drive to the trailhead and follow the river into the forest.",
+            "stops": [
+              {
+                "_key": "71dcd9112412",
+                "name": "Sharna bridge",
+                "note": "Meet the horses and start walking"
+              },
+              {
+                "_key": "38d8e43e41f1",
+                "name": "Forest trail",
+                "note": "Rhododendron, oak, bamboo and ferns"
+              }
+            ],
+            "drive": "About 1 hour",
+            "stay": "Campsite at Soe Thangthangkha"
+          },
+          {
+            "_key": "1ee9b26885f1",
+            "title": "Trek day 2: to Jangothang",
+            "summary": "The trees thin out and Mount Jomolhari comes into view.",
+            "stops": [
+              {
+                "_key": "9c4ba43d67b2",
+                "name": "Army outpost",
+                "note": "A checkpoint on the way up the valley"
+              },
+              {
+                "_key": "710eb5287d20",
+                "name": "Highland settlements",
+                "note": "See how herding families live at this altitude"
+              },
+              {
+                "_key": "254eb7b2b236",
+                "name": "First views of Mount Jomolhari"
+              }
+            ],
+            "stay": "Campsite at Jangothang",
+            "image": {
+              "_type": "image",
+              "src": "/treks/jomolhari-river.jpg",
+              "alt": "A river winding through a green mountain valley"
+            }
+          },
+          {
+            "_key": "fabbb1f7833c",
+            "title": "Trek day 3: Jangothang base camp",
+            "summary": "No need to move camp today. Explore, rest and let your body adjust.",
+            "stops": [
+              {
+                "_key": "7cb286f93e73",
+                "name": "Tshophu twin lakes",
+                "note": "A walk up to two high mountain lakes"
+              },
+              {
+                "_key": "892207a802b2",
+                "name": "Time with the highlanders",
+                "note": "Meet local herders, and bring your camera"
+              }
+            ],
+            "stay": "Campsite at Jangothang",
+            "image": {
+              "_type": "image",
+              "src": "/treks/jomolhari-camp.jpg",
+              "alt": "Trekking camp below dark, snow-streaked peaks"
+            }
+          },
+          {
+            "_key": "2095e81f41d6",
+            "title": "Trek day 4: Jangothang to Lingshi",
+            "summary": "Over the first high pass, with three great peaks around you.",
+            "stops": [
+              {
+                "_key": "7c87a1e25420",
+                "name": "Views of Jomolhari, Jichu Drake and Tserim Gang"
+              },
+              {
+                "_key": "91c09d17d7cb",
+                "name": "Nyele La pass",
+                "note": "Above 4,700 m"
+              }
+            ],
+            "stay": "Campsite at Lingshi",
+            "image": {
+              "_type": "image",
+              "src": "/treks/glacial-lakes.jpg",
+              "alt": "Turquoise glacial lakes below a snowy ridge"
+            }
+          },
+          {
+            "_key": "a35eac3118c8",
+            "title": "Trek day 5: Lingshi to Shodu",
+            "summary": "The longest day, and the highest point of the trek.",
+            "stops": [
+              {
+                "_key": "41a27012a416",
+                "name": "Yeli La pass",
+                "note": "Above 4,800 m"
+              }
+            ],
+            "walk": "8 to 9 hours",
+            "stay": "Campsite at Shodu"
+          },
+          {
+            "_key": "19b5e3b698b3",
+            "title": "Trek day 6: Shodu to Barshong",
+            "summary": "Back down towards the trees, beside the river.",
+            "stops": [
+              {
+                "_key": "945c1afa7508",
+                "name": "Cliffs and waterfalls",
+                "note": "Along much of the trail"
+              }
+            ],
+            "walk": "6 to 7 hours",
+            "stay": "Campsite at Barshong"
+          },
+          {
+            "_key": "c664423c98c3",
+            "title": "Trek day 7: Barshong to Thimphu",
+            "summary": "A last forest walk, then a hot shower and a real bed.",
+            "stops": [
+              {
+                "_key": "cd68a9f90cfd",
+                "name": "Rhododendron and conifer forest"
+              },
+              {
+                "_key": "00f32ee43ebb",
+                "name": "Cliff path above the Thimphu river",
+                "note": "Your driver meets you at Dolam Kencho"
+              }
+            ],
+            "walk": "5 to 6 hours",
+            "drive": "About 1½ hours",
+            "stay": "Hotel in Thimphu"
+          },
+          {
+            "_key": "8dc0561d0b51",
+            "title": "A day in Thimphu",
+            "summary": "Easy sightseeing around the capital after your days on the trail.",
+            "stops": [
+              {
+                "_key": "d0d52e1d5f04",
+                "name": "Memorial Chorten",
+                "note": "Where Thimphu’s residents come to pray and walk clockwise around the stupa"
+              },
+              {
+                "_key": "d665defa4a85",
+                "name": "Buddha Point (Kuensel Phodrang)",
+                "note": "A giant seated Buddha looking over the Thimphu valley"
+              },
+              {
+                "_key": "f0a213c09c3c",
+                "name": "Takin Preserve",
+                "note": "See the takin, Bhutan’s national animal"
+              },
+              {
+                "_key": "86885868a3c1",
+                "name": "Tashichho Dzong",
+                "note": "The seat of government and of the central monk body"
+              },
+              {
+                "_key": "5d10a52d8d34",
+                "name": "Craft bazaar",
+                "note": "Handmade goods from Bhutanese makers"
+              }
+            ],
+            "stay": "Hotel in Thimphu",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-ab37a0df7734431256d575673fb0b16e2e8faafa-3024x4032-jpg"
+              },
+              "alt": "The giant Buddha at Buddha Point, Thimphu"
+            }
+          },
+          {
+            "_key": "eddb4296922d",
+            "title": "Thimphu to Punakha",
+            "summary": "Over the Dochula Pass and down into the warm, green Punakha valley.",
+            "stops": [
+              {
+                "_key": "a682158bb3e8",
+                "name": "Dochula Pass",
+                "note": "108 chortens, with Himalayan views on a clear day"
+              },
+              {
+                "_key": "29eb37879e88",
+                "name": "Chimi Lhakhang",
+                "note": "The fertility temple linked to Drukpa Kunley, the “Divine Madman”"
+              }
+            ],
+            "drive": "About 2 hours",
+            "stay": "Hotel in Punakha",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-f3a983bb126a24fb5d47c96c9d3231525b44bdb1-5712x3213-jpg"
+              },
+              "alt": "Chimi Lhakhang in Punakha"
+            }
+          },
+          {
+            "_key": "056f8626f6d1",
+            "title": "Punakha to Paro",
+            "summary": "Punakha’s sights in the morning, then the drive back west.",
+            "stops": [
+              {
+                "_key": "9a2687ea2d99",
+                "name": "Punakha Dzong",
+                "note": "One of Bhutan’s most beautiful dzongs, where two rivers meet"
+              },
+              {
+                "_key": "0e9bb8ed57b1",
+                "name": "Hike to Khamsum Yulley Chorten",
+                "note": "A walk up through the fields to a temple with wide valley views"
+              },
+              {
+                "_key": "0fa4b1cdcfe7",
+                "name": "Punakha Suspension Bridge",
+                "note": "A long footbridge hung with prayer flags"
+              },
+              {
+                "_key": "4864d59e3478",
+                "name": "Stroll through Paro town"
+              }
+            ],
+            "drive": "About 3 hours",
+            "stay": "Hotel in Paro",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-02891fe16babb3bf1be37fe31c5818529cada452-3212x4494-jpg"
+              },
+              "alt": "Khamsum Yulley Chorten in Punakha"
+            }
+          },
+          {
+            "_key": "0c46a5658735",
+            "title": "Departure from Paro",
+            "summary": "After breakfast we drive you to the airport for your flight home.",
+            "stops": [
+              {
+                "_key": "008ce3059a9c",
+                "name": "Breakfast at your hotel"
+              },
+              {
+                "_key": "70e4cc98c2db",
+                "name": "Transfer to Paro International Airport"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "inclusions": [
+      "Sustainable Development Fee (SDF)",
+      "Bhutan visa fee",
+      "Luxury vehicle with driver",
+      "English-speaking guide throughout",
+      "All meals, including packed lunches",
+      "Bottled water throughout",
+      "Hotels rated 3 stars and above",
+      "Local SIM card"
+    ],
+    "trekInclusions": [
+      "Park entrance fees and trekking permits",
+      "Experienced trekking guide",
+      "Chef and helper",
+      "Horses and horsemen to carry the gear",
+      "All meals, tea, coffee and snacks",
+      "Sleeping, dining and toilet tents",
+      "Insulated mats and sleeping bags",
+      "Medical kit"
+    ],
+    "exclusions": [
+      "International airfare",
+      "Monument entrance fees",
+      "Alcohol and other drinks",
+      "Personal expenses",
+      "Costs caused by events beyond our control"
+    ],
+    "goodToKnow": [
+      "The itinerary is flexible. We can shorten it, extend it or change the sightseeing days.",
+      "These treks go to high altitude. Tell us about any health conditions, and speak to your doctor before you book.",
+      "Nights at camp are cold. Bring warm layers, rain protection and boots you have already worn in.",
+      "We provide sleeping bags, but you are welcome to bring your own.",
+      "Walking times are estimates. Weather and trail conditions can change the plan."
+    ],
+    "gallery": [
+      {
+        "_key": "db7a9ace10e5",
+        "_type": "image",
+        "src": "/treks/jomolhari.jpg",
+        "alt": "Trekkers looking up at snow-covered Mount Jomolhari"
+      },
+      {
+        "_key": "36fafe2dcc78",
+        "_type": "image",
+        "src": "/treks/jomolhari-camp.jpg",
+        "alt": "Trekking camp below dark, snow-streaked peaks"
+      },
+      {
+        "_key": "68a0a8d64b84",
+        "_type": "image",
+        "src": "/treks/glacial-lakes.jpg",
+        "alt": "Turquoise glacial lakes below a snowy ridge"
+      },
+      {
+        "_key": "6436584f6dcb",
+        "_type": "image",
+        "src": "/treks/jomolhari-river.jpg",
+        "alt": "A river winding through a green mountain valley"
+      }
+    ],
+    "difficulty": "Challenging"
+  },
+  {
+    "_id": "tour-druk-path-trek",
+    "_type": "tour",
+    "title": "Druk Path Trek",
+    "slug": {
+      "_type": "slug",
+      "current": "druk-path-trek"
+    },
+    "category": "trekking",
+    "durationDays": 10,
+    "durationNights": 9,
+    "featured": false,
+    "published": true,
+    "summary": "Walk the high ridges between Paro and Thimphu, camping beside mountain lakes. Four days on the trail.",
+    "coverImage": {
+      "_type": "image",
+      "src": "/treks/druk-path.jpg",
+      "alt": "Tent pitched on a high meadow at dusk"
+    },
+    "description": [
+      {
+        "_key": "61967a03d92d",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ce6cc100a4f0",
+            "_type": "span",
+            "marks": [],
+            "text": "The Druk Path links Paro and Thimphu the old way: on foot, over the ridges between the two valleys. It is one of Bhutan’s most popular short treks, with a monastery, a mountain lake and wide Himalayan views packed into four days."
+          }
+        ]
+      },
+      {
+        "_key": "6c76f17d7d42",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "40de6d0c93f2",
+            "_type": "span",
+            "marks": [],
+            "text": "It suits reasonably fit walkers who want both nature and culture. Days in Paro, Thimphu and Punakha complete the trip."
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      "Walk from Paro to Thimphu over the ridges",
+      "Camp near Jimilangtsho lake",
+      "Phajoding Monastery above Thimphu",
+      "Himalayan views on clear days",
+      "Hike to Tiger’s Nest Monastery",
+      "Punakha Dzong and the Dochula Pass"
+    ],
+    "destinations": [
+      "Paro",
+      "Jimilangtsho",
+      "Thimphu",
+      "Punakha"
+    ],
+    "itineraries": [
+      {
+        "_key": "e1f6a6719eba",
+        "days": 10,
+        "nights": 9,
+        "plan": [
+          {
+            "_key": "4c905cc850c6",
+            "title": "Arrive in Paro",
+            "summary": "Your guide meets you at the airport. A gentle first day helps you get used to the altitude.",
+            "stops": [
+              {
+                "_key": "4979ef6bd928",
+                "name": "Lunch in Paro town"
+              },
+              {
+                "_key": "7b3e7fcb9ef5",
+                "name": "Stroll through Paro town"
+              }
+            ],
+            "stay": "Hotel in Paro",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-8ef07d4d25412ab163f9c73ff9d1d066c2a80359-4032x2268-jpg"
+              },
+              "alt": "Paro valley and airport"
+            }
+          },
+          {
+            "_key": "7eed5ae44f79",
+            "title": "Tiger’s Nest",
+            "summary": "A classic walk, and good preparation for the trek ahead.",
+            "stops": [
+              {
+                "_key": "72bc6bd58505",
+                "name": "Hike to Tiger’s Nest (Paro Taktsang)",
+                "note": "Bhutan’s best-known monastery, built into the cliff face"
+              },
+              {
+                "_key": "519c257d9944",
+                "name": "Traditional hot stone bath",
+                "note": "River stones heated in a fire warm the water"
+              }
+            ],
+            "stay": "Hotel in Paro",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-b9da08dfa1182b15432e73d1822b7b8e2b38dc0a-3213x5712-jpg"
+              },
+              "alt": "Tiger’s Nest Monastery on its cliff"
+            }
+          },
+          {
+            "_key": "bd0ce7310f03",
+            "title": "Trek day 1: Jele Dzong to Jangchulakha",
+            "summary": "Drive up to Jele Dzong, then start along the ridge.",
+            "stops": [
+              {
+                "_key": "79b738040846",
+                "name": "Jele Dzong",
+                "note": "The start of the trail"
+              },
+              {
+                "_key": "4a3fca67c439",
+                "name": "About 10 km on foot"
+              }
+            ],
+            "walk": "4 to 5 hours",
+            "stay": "Campsite at Jangchulakha (3,770 m)",
+            "image": {
+              "_type": "image",
+              "src": "/treks/druk-path-walkers.jpg",
+              "alt": "Walkers on a grassy ridge above the clouds"
+            }
+          },
+          {
+            "_key": "50faf57d3c2e",
+            "title": "Trek day 2: to Jimilangtsho",
+            "summary": "Through high country to a camp near the lake.",
+            "stops": [
+              {
+                "_key": "b54b0301aefe",
+                "name": "Jimilangtsho",
+                "note": "A quiet mountain lake"
+              },
+              {
+                "_key": "dcfc0e10a2ec",
+                "name": "About 10 km on foot"
+              }
+            ],
+            "walk": "4 to 5 hours",
+            "stay": "Campsite near the lake (3,870 m)",
+            "image": {
+              "_type": "image",
+              "src": "/treks/druk-path-horses.jpg",
+              "alt": "Pack horses on a high ridge"
+            }
+          },
+          {
+            "_key": "5c3bd1b08b3f",
+            "title": "Trek day 3: to Labana by Simkotra",
+            "summary": "The longest day on the trail.",
+            "stops": [
+              {
+                "_key": "1f4bb9eae19a",
+                "name": "Simkotra",
+                "note": "Passed along the way"
+              },
+              {
+                "_key": "c5c5edd65353",
+                "name": "About 10 km on foot"
+              }
+            ],
+            "walk": "7 to 8 hours",
+            "stay": "Campsite at Labana (3,750 m)",
+            "image": {
+              "_type": "image",
+              "src": "/treks/druk-path.jpg",
+              "alt": "Tent pitched on a high meadow at dusk"
+            }
+          },
+          {
+            "_key": "58f375df8699",
+            "title": "Trek day 4: Labana to Thimphu",
+            "summary": "Down to the capital, with time to rest in the afternoon.",
+            "stops": [
+              {
+                "_key": "63845d7fcced",
+                "name": "Phajoding Monastery",
+                "note": "High above the Thimphu valley"
+              },
+              {
+                "_key": "4b747fd21a48",
+                "name": "Takin Preserve",
+                "note": "See the takin, Bhutan’s national animal"
+              }
+            ],
+            "walk": "3 to 4 hours",
+            "stay": "Hotel in Thimphu"
+          },
+          {
+            "_key": "923e7f8e14dc",
+            "title": "A day in Thimphu",
+            "summary": "Easy sightseeing around the capital after your days on the trail.",
+            "stops": [
+              {
+                "_key": "c1164535b2d7",
+                "name": "Memorial Chorten",
+                "note": "Where Thimphu’s residents come to pray and walk clockwise around the stupa"
+              },
+              {
+                "_key": "cfc24e587cc6",
+                "name": "Buddha Point (Kuensel Phodrang)",
+                "note": "A giant seated Buddha looking over the Thimphu valley"
+              },
+              {
+                "_key": "17e4e8b9ef0d",
+                "name": "Tashichho Dzong",
+                "note": "The seat of government and of the central monk body"
+              },
+              {
+                "_key": "0446a7db27f2",
+                "name": "Craft bazaar",
+                "note": "Handmade goods from Bhutanese makers"
+              }
+            ],
+            "stay": "Hotel in Thimphu",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-ab37a0df7734431256d575673fb0b16e2e8faafa-3024x4032-jpg"
+              },
+              "alt": "The giant Buddha at Buddha Point, Thimphu"
+            }
+          },
+          {
+            "_key": "2545ebf03a61",
+            "title": "Thimphu to Punakha",
+            "summary": "Over the Dochula Pass and down into the warm, green Punakha valley.",
+            "stops": [
+              {
+                "_key": "3cad94c558d5",
+                "name": "Dochula Pass",
+                "note": "108 chortens, with Himalayan views on a clear day"
+              },
+              {
+                "_key": "8b1e481282fd",
+                "name": "Chimi Lhakhang",
+                "note": "The fertility temple linked to Drukpa Kunley, the “Divine Madman”"
+              },
+              {
+                "_key": "d37210bb16cc",
+                "name": "Punakha Dzong",
+                "note": "One of Bhutan’s most beautiful dzongs, where two rivers meet"
+              }
+            ],
+            "drive": "About 2 hours",
+            "stay": "Hotel in Punakha",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-f3a983bb126a24fb5d47c96c9d3231525b44bdb1-5712x3213-jpg"
+              },
+              "alt": "Chimi Lhakhang in Punakha"
+            }
+          },
+          {
+            "_key": "df309d60cab8",
+            "title": "Punakha to Paro",
+            "summary": "Punakha’s sights in the morning, then the drive back west.",
+            "stops": [
+              {
+                "_key": "b07a8e7419da",
+                "name": "Hike to Khamsum Yulley Chorten",
+                "note": "A walk up through the fields to a temple with wide valley views"
+              },
+              {
+                "_key": "b6d54718e35a",
+                "name": "Punakha Suspension Bridge",
+                "note": "A long footbridge hung with prayer flags"
+              },
+              {
+                "_key": "6f13cbace032",
+                "name": "Nunnery visit",
+                "note": "Meet the nuns and hear about their daily life"
+              },
+              {
+                "_key": "be974585f25d",
+                "name": "Stroll through Paro town"
+              }
+            ],
+            "drive": "About 3 hours",
+            "stay": "Hotel in Paro",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-02891fe16babb3bf1be37fe31c5818529cada452-3212x4494-jpg"
+              },
+              "alt": "Khamsum Yulley Chorten in Punakha"
+            }
+          },
+          {
+            "_key": "5d65d8d79f81",
+            "title": "Departure from Paro",
+            "summary": "After breakfast we drive you to the airport for your flight home.",
+            "stops": [
+              {
+                "_key": "c02ee646eec3",
+                "name": "Breakfast at your hotel"
+              },
+              {
+                "_key": "1383ff1feb5a",
+                "name": "Transfer to Paro International Airport"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "inclusions": [
+      "Sustainable Development Fee (SDF)",
+      "Bhutan visa fee",
+      "Luxury vehicle with driver",
+      "English-speaking guide throughout",
+      "All meals, including packed lunches",
+      "Bottled water throughout",
+      "Hotels rated 3 stars and above",
+      "Local SIM card"
+    ],
+    "trekInclusions": [
+      "Park entrance fees and trekking permits",
+      "Experienced trekking guide",
+      "Chef and helper",
+      "Horses and horsemen to carry the gear",
+      "All meals, tea, coffee and snacks",
+      "Sleeping, dining and toilet tents",
+      "Insulated mats and sleeping bags",
+      "Medical kit"
+    ],
+    "exclusions": [
+      "International airfare",
+      "Monument entrance fees",
+      "Alcohol and other drinks",
+      "Personal expenses",
+      "Costs caused by events beyond our control"
+    ],
+    "goodToKnow": [
+      "The itinerary is flexible. We can shorten it, extend it or change the sightseeing days.",
+      "These treks go to high altitude. Tell us about any health conditions, and speak to your doctor before you book.",
+      "Nights at camp are cold. Bring warm layers, rain protection and boots you have already worn in.",
+      "We provide sleeping bags, but you are welcome to bring your own.",
+      "Walking times are estimates. Weather and trail conditions can change the plan."
+    ],
+    "gallery": [
+      {
+        "_key": "be781438dbc5",
+        "_type": "image",
+        "src": "/treks/druk-path.jpg",
+        "alt": "Tent pitched on a high meadow at dusk"
+      },
+      {
+        "_key": "e475bf60155a",
+        "_type": "image",
+        "src": "/treks/druk-path-horses.jpg",
+        "alt": "Pack horses on a high ridge"
+      },
+      {
+        "_key": "fa4782146258",
+        "_type": "image",
+        "src": "/treks/druk-path-walkers.jpg",
+        "alt": "Walkers on a grassy ridge above the clouds"
+      },
+      {
+        "_key": "b0396a30f91d",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-99e9a85c5133e200923384511efd1f66d384523a-4032x2268-jpg"
+        },
+        "alt": "Punakha Dzong with jacaranda trees in bloom"
+      }
+    ],
+    "difficulty": "Moderate"
+  },
+  {
+    "_id": "tour-dagala-thousand-lakes-trek",
+    "_type": "tour",
+    "title": "Dagala Thousand Lakes Trek",
+    "slug": {
+      "_type": "slug",
+      "current": "dagala-thousand-lakes-trek"
+    },
+    "category": "trekking",
+    "durationDays": 10,
+    "durationNights": 9,
+    "featured": false,
+    "published": true,
+    "summary": "Four days among high mountain lakes south of Thimphu, with a sweep of Himalayan peaks on clear days.",
+    "coverImage": {
+      "_type": "image",
+      "src": "/treks/dagala-camp.jpg",
+      "alt": "Trekkers resting by their tent in a mountain meadow"
+    },
+    "description": [
+      {
+        "_key": "2dbf6db877fc",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "7fe515f7e83c",
+            "_type": "span",
+            "marks": [],
+            "text": "This trek climbs to a high country dotted with mountain lakes. On a clear day the view runs along the Himalayas, as far as Kanchenjunga, the third-highest mountain in the world."
+          }
+        ]
+      },
+      {
+        "_key": "07b8140d2b0f",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "5d9eb54c96be",
+            "_type": "span",
+            "marks": [],
+            "text": "It is a moderate trek of four days and three nights, with sightseeing in Thimphu, Punakha and Paro before and after."
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      "High lakes, including Dala Tsho",
+      "Wide Himalayan views on clear days",
+      "Three nights camping in the mountains",
+      "A walk to the giant Buddha above Thimphu",
+      "Punakha Dzong and the Dochula Pass",
+      "Hike to Tiger’s Nest Monastery"
+    ],
+    "destinations": [
+      "Thimphu",
+      "Dagala",
+      "Punakha",
+      "Paro"
+    ],
+    "itineraries": [
+      {
+        "_key": "007697677fff",
+        "days": 10,
+        "nights": 9,
+        "plan": [
+          {
+            "_key": "36aae6bd00f8",
+            "title": "Arrive in Paro, on to Thimphu",
+            "summary": "Your guide meets you at the airport. After lunch, follow the river to the capital.",
+            "stops": [
+              {
+                "_key": "74f11763f5ed",
+                "name": "Lunch in Paro town"
+              },
+              {
+                "_key": "2b806a082d65",
+                "name": "Tachog Lhakhang and iron bridge",
+                "note": "A family temple reached by a traditional iron chain bridge"
+              }
+            ],
+            "drive": "About 1 hour",
+            "stay": "Hotel in Thimphu",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-8ef07d4d25412ab163f9c73ff9d1d066c2a80359-4032x2268-jpg"
+              },
+              "alt": "Paro valley and airport"
+            }
+          },
+          {
+            "_key": "31c0117df953",
+            "title": "A day in Thimphu",
+            "summary": "Sightseeing with a warm-up walk to stretch your legs.",
+            "stops": [
+              {
+                "_key": "e5bb74702cb4",
+                "name": "Memorial Chorten",
+                "note": "Where Thimphu’s residents come to pray and walk clockwise around the stupa"
+              },
+              {
+                "_key": "bcf36e001e23",
+                "name": "Takin Preserve",
+                "note": "See the takin, Bhutan’s national animal"
+              },
+              {
+                "_key": "6a502479d942",
+                "name": "Walk from Changangkha Lhakhang to Buddha Point",
+                "note": "About 3 hours on foot"
+              },
+              {
+                "_key": "5ba832ecce87",
+                "name": "Buddha Point (Kuensel Phodrang)",
+                "note": "A giant seated Buddha looking over the Thimphu valley"
+              },
+              {
+                "_key": "2f68b381cbc8",
+                "name": "Craft bazaar",
+                "note": "Handmade goods from Bhutanese makers"
+              },
+              {
+                "_key": "6cd9ee83fd3c",
+                "name": "Tashichho Dzong",
+                "note": "The seat of government and of the central monk body"
+              }
+            ],
+            "stay": "Hotel in Thimphu",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-3cd5e03d92bbb534800189e266d4d4f72ecac2dd-3024x4032-jpg"
+              },
+              "alt": "Tashichho Dzong in Thimphu"
+            }
+          },
+          {
+            "_key": "2a8a473efe03",
+            "title": "Trek day 1: Gyenekha to Gur",
+            "summary": "A short drive to Gyenekha village, then uphill to the first camp.",
+            "stops": [
+              {
+                "_key": "ed9396cb7008",
+                "name": "Gyenekha village",
+                "note": "The start of the trail"
+              }
+            ],
+            "walk": "About 4 hours",
+            "drive": "About 30 minutes",
+            "stay": "Campsite at Gur (3,290 m)"
+          },
+          {
+            "_key": "ca3076afd3c4",
+            "title": "Trek day 2: Gur to the lakes",
+            "summary": "Up through the last of the forest and out into open country.",
+            "stops": [
+              {
+                "_key": "63d2656195b5",
+                "name": "Open ridges and high pasture"
+              }
+            ],
+            "walk": "5 to 6 hours",
+            "stay": "Campsite near Labatama",
+            "image": {
+              "_type": "image",
+              "src": "/treks/dagala-ridge.jpg",
+              "alt": "Trail along an open ridge under a deep blue sky"
+            }
+          },
+          {
+            "_key": "85d886e7ea15",
+            "title": "Trek day 3: Labatama to Panka",
+            "summary": "The best day for mountain views.",
+            "stops": [
+              {
+                "_key": "7decc56eefb6",
+                "name": "Dala Tsho",
+                "note": "One of the high lakes on the route"
+              },
+              {
+                "_key": "3a347d09a68b",
+                "name": "Himalayan panorama",
+                "note": "Jichu Drake, Masang Gang and, in very clear weather, Everest"
+              }
+            ],
+            "walk": "6 to 7 hours",
+            "stay": "Campsite at Panka (4,000 m)",
+            "image": {
+              "_type": "image",
+              "src": "/treks/dagala-camp.jpg",
+              "alt": "Trekkers resting by their tent in a mountain meadow"
+            }
+          },
+          {
+            "_key": "05d1a434c1f8",
+            "title": "Trek day 4: Panka to Thimphu",
+            "summary": "Down to the road and back to the capital.",
+            "stops": [
+              {
+                "_key": "31c015b9eff2",
+                "name": "Rest and relax"
+              },
+              {
+                "_key": "24c54b925f32",
+                "name": "Stroll through town"
+              }
+            ],
+            "walk": "3 to 4 hours",
+            "stay": "Hotel in Thimphu"
+          },
+          {
+            "_key": "f442306dde24",
+            "title": "Thimphu to Punakha",
+            "summary": "Over the Dochula Pass and down into the warm, green Punakha valley.",
+            "stops": [
+              {
+                "_key": "c1cd81a1c08c",
+                "name": "Dochula Pass",
+                "note": "108 chortens, with Himalayan views on a clear day"
+              },
+              {
+                "_key": "8ef5eaf7d700",
+                "name": "Chimi Lhakhang",
+                "note": "The fertility temple linked to Drukpa Kunley, the “Divine Madman”"
+              },
+              {
+                "_key": "7ac957dfc6a7",
+                "name": "Punakha Dzong",
+                "note": "One of Bhutan’s most beautiful dzongs, where two rivers meet"
+              }
+            ],
+            "drive": "About 2 hours",
+            "stay": "Hotel in Punakha",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-f3a983bb126a24fb5d47c96c9d3231525b44bdb1-5712x3213-jpg"
+              },
+              "alt": "Chimi Lhakhang in Punakha"
+            }
+          },
+          {
+            "_key": "f940aa022971",
+            "title": "Punakha to Paro",
+            "summary": "Punakha’s sights in the morning, then the drive back west.",
+            "stops": [
+              {
+                "_key": "3b13c82207ba",
+                "name": "Hike to Khamsum Yulley Chorten",
+                "note": "A walk up through the fields to a temple with wide valley views"
+              },
+              {
+                "_key": "a6b1d58cba54",
+                "name": "Punakha Suspension Bridge",
+                "note": "A long footbridge hung with prayer flags"
+              },
+              {
+                "_key": "2a0c1b951057",
+                "name": "National Museum",
+                "note": "Masks, thangka paintings and textiles from across Bhutan"
+              },
+              {
+                "_key": "1f114fd3746d",
+                "name": "Rinpung Dzong",
+                "note": "Paro’s great fortress, home to monks and the valley’s administration"
+              }
+            ],
+            "drive": "About 3 hours",
+            "stay": "Hotel in Paro",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-02891fe16babb3bf1be37fe31c5818529cada452-3212x4494-jpg"
+              },
+              "alt": "Khamsum Yulley Chorten in Punakha"
+            }
+          },
+          {
+            "_key": "e6c437bc7da8",
+            "title": "Tiger’s Nest",
+            "summary": "Finish with Bhutan’s most famous walk.",
+            "stops": [
+              {
+                "_key": "23aff5704819",
+                "name": "Hike to Tiger’s Nest (Paro Taktsang)",
+                "note": "Bhutan’s best-known monastery, built into the cliff face"
+              },
+              {
+                "_key": "847b4aa00793",
+                "name": "Traditional hot stone bath",
+                "note": "River stones heated in a fire warm the water"
+              },
+              {
+                "_key": "7c428d3edd8d",
+                "name": "Stroll through Paro town"
+              }
+            ],
+            "stay": "Hotel in Paro",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-b9da08dfa1182b15432e73d1822b7b8e2b38dc0a-3213x5712-jpg"
+              },
+              "alt": "Tiger’s Nest Monastery on its cliff"
+            }
+          },
+          {
+            "_key": "6062c9dee6d7",
+            "title": "Departure from Paro",
+            "summary": "After breakfast we drive you to the airport for your flight home.",
+            "stops": [
+              {
+                "_key": "1a21563eab50",
+                "name": "Breakfast at your hotel"
+              },
+              {
+                "_key": "b894a73fb2c2",
+                "name": "Transfer to Paro International Airport"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "inclusions": [
+      "Sustainable Development Fee (SDF)",
+      "Bhutan visa fee",
+      "Luxury vehicle with driver",
+      "English-speaking guide throughout",
+      "All meals, including packed lunches",
+      "Bottled water throughout",
+      "Hotels rated 3 stars and above",
+      "Local SIM card"
+    ],
+    "trekInclusions": [
+      "Park entrance fees and trekking permits",
+      "Experienced trekking guide",
+      "Chef and helper",
+      "Horses and horsemen to carry the gear",
+      "All meals, tea, coffee and snacks",
+      "Sleeping, dining and toilet tents",
+      "Insulated mats and sleeping bags",
+      "Medical kit"
+    ],
+    "exclusions": [
+      "International airfare",
+      "Monument entrance fees",
+      "Alcohol and other drinks",
+      "Personal expenses",
+      "Costs caused by events beyond our control"
+    ],
+    "goodToKnow": [
+      "The itinerary is flexible. We can shorten it, extend it or change the sightseeing days.",
+      "These treks go to high altitude. Tell us about any health conditions, and speak to your doctor before you book.",
+      "Nights at camp are cold. Bring warm layers, rain protection and boots you have already worn in.",
+      "We provide sleeping bags, but you are welcome to bring your own.",
+      "Walking times are estimates. Weather and trail conditions can change the plan."
+    ],
+    "gallery": [
+      {
+        "_key": "73bc470eb014",
+        "_type": "image",
+        "src": "/treks/dagala-camp.jpg",
+        "alt": "Trekkers resting by their tent in a mountain meadow"
+      },
+      {
+        "_key": "6e6625e9f611",
+        "_type": "image",
+        "src": "/treks/dagala-ridge.jpg",
+        "alt": "Trail along an open ridge under a deep blue sky"
+      },
+      {
+        "_key": "ef738e3e4789",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-b9da08dfa1182b15432e73d1822b7b8e2b38dc0a-3213x5712-jpg"
+        },
+        "alt": "Tiger’s Nest Monastery on its cliff"
+      },
+      {
+        "_key": "0772d7f4bd18",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-02891fe16babb3bf1be37fe31c5818529cada452-3212x4494-jpg"
+        },
+        "alt": "Khamsum Yulley Chorten in Punakha"
+      }
+    ],
+    "difficulty": "Moderate"
+  },
+  {
+    "_id": "tour-sagala-trek",
+    "_type": "tour",
+    "title": "Sagala Trek",
+    "slug": {
+      "_type": "slug",
+      "current": "sagala-trek"
+    },
+    "category": "trekking",
+    "durationDays": 7,
+    "durationNights": 6,
+    "featured": false,
+    "published": true,
+    "summary": "A three-day trek from the Haa valley back to Paro, with a full circle of Himalayan views.",
+    "coverImage": {
+      "_type": "image",
+      "src": "/treks/ridge-camp.jpg",
+      "alt": "Blue tents at a mountain campsite"
+    },
+    "description": [
+      {
+        "_key": "004617b62863",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "be3d65de0d0e",
+            "_type": "span",
+            "marks": [],
+            "text": "This trek starts in the peaceful Haa valley and crosses the Sagala and Ningula passes, where you can look out over the Himalayas in every direction."
+          }
+        ]
+      },
+      {
+        "_key": "5991959aa4bf",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "69334f31f778",
+            "_type": "span",
+            "marks": [],
+            "text": "At three days it is a good choice if you want real mountain walking and camping without the length of Bhutan’s bigger treks."
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      "360-degree mountain views",
+      "The peaceful Haa valley",
+      "Chele La pass by road",
+      "Haa’s White and Black temples",
+      "Two nights camping on the passes",
+      "Hike to Tiger’s Nest Monastery"
+    ],
+    "destinations": [
+      "Paro",
+      "Haa",
+      "Sagala"
+    ],
+    "itineraries": [
+      {
+        "_key": "5c812b6d856c",
+        "days": 7,
+        "nights": 6,
+        "plan": [
+          {
+            "_key": "abfe6ea26307",
+            "title": "Arrive in Paro",
+            "summary": "Your guide meets you at the airport. A gentle first day helps you get used to the altitude.",
+            "stops": [
+              {
+                "_key": "71f9e8dd3c84",
+                "name": "Lunch in Paro town"
+              },
+              {
+                "_key": "2f88de9501bc",
+                "name": "National Museum",
+                "note": "Masks, thangka paintings and textiles from across Bhutan"
+              },
+              {
+                "_key": "10500c9edd08",
+                "name": "Rinpung Dzong",
+                "note": "Paro’s great fortress, home to monks and the valley’s administration"
+              },
+              {
+                "_key": "b4e2645f54ac",
+                "name": "Kyichu Lhakhang",
+                "note": "One of the oldest temples in Bhutan"
+              }
+            ],
+            "stay": "Hotel in Paro",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-8ef07d4d25412ab163f9c73ff9d1d066c2a80359-4032x2268-jpg"
+              },
+              "alt": "Paro valley and airport"
+            }
+          },
+          {
+            "_key": "35c44b2d34e6",
+            "title": "Tiger’s Nest",
+            "summary": "A classic walk, and good preparation for the trek ahead.",
+            "stops": [
+              {
+                "_key": "0bb2b4f636a0",
+                "name": "Hike to Tiger’s Nest (Paro Taktsang)",
+                "note": "Bhutan’s best-known monastery, built into the cliff face"
+              },
+              {
+                "_key": "849b1d6cd9c1",
+                "name": "Traditional hot stone bath",
+                "note": "River stones heated in a fire warm the water"
+              },
+              {
+                "_key": "a3995297bc8d",
+                "name": "Stroll through Paro town"
+              }
+            ],
+            "stay": "Hotel in Paro",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-b9da08dfa1182b15432e73d1822b7b8e2b38dc0a-3213x5712-jpg"
+              },
+              "alt": "Tiger’s Nest Monastery on its cliff"
+            }
+          },
+          {
+            "_key": "43b81908ef75",
+            "title": "Paro to Haa",
+            "summary": "Over a high road pass into the peaceful Haa valley.",
+            "stops": [
+              {
+                "_key": "682d6b9ac4cc",
+                "name": "Chele La pass",
+                "note": "A high road pass between Paro and Haa"
+              },
+              {
+                "_key": "8feb4edf51c5",
+                "name": "Lhakhang Karpo",
+                "note": "The White Temple"
+              },
+              {
+                "_key": "c404c683c049",
+                "name": "Lhakhang Nagpo",
+                "note": "The Black Temple"
+              }
+            ],
+            "drive": "About 3 hours",
+            "stay": "Hotel in Haa"
+          },
+          {
+            "_key": "de9c70859b16",
+            "title": "Trek day 1: up to Sagala pass",
+            "summary": "Leave the valley behind and climb to your first camp.",
+            "stops": [
+              {
+                "_key": "ea801ccaa248",
+                "name": "Sagala pass"
+              }
+            ],
+            "walk": "5 to 6 hours",
+            "stay": "Campsite at Sagala",
+            "image": {
+              "_type": "image",
+              "src": "/treks/ridge-camp.jpg",
+              "alt": "Blue tents at a mountain campsite"
+            }
+          },
+          {
+            "_key": "736c6a537ab5",
+            "title": "Trek day 2: Sagala to Ningula pass",
+            "summary": "The day for views: mountains on every side.",
+            "stops": [
+              {
+                "_key": "6de54eb41a9a",
+                "name": "360-degree Himalayan panorama"
+              }
+            ],
+            "walk": "6 to 7 hours",
+            "stay": "Campsite at Ningula pass",
+            "image": {
+              "_type": "image",
+              "src": "/treks/druk-path-walkers.jpg",
+              "alt": "Walkers on a grassy ridge above the clouds"
+            }
+          },
+          {
+            "_key": "d2e2b58df7ea",
+            "title": "Trek day 3: Ningula pass to Paro",
+            "summary": "A long walk out, with a hot bath waiting.",
+            "stops": [
+              {
+                "_key": "05cab2bab8c8",
+                "name": "Traditional hot stone bath",
+                "note": "River stones heated in a fire warm the water"
+              }
+            ],
+            "walk": "7 to 8 hours",
+            "drive": "About 1¾ hours",
+            "stay": "Hotel in Paro"
+          },
+          {
+            "_key": "12edd7baae7e",
+            "title": "Departure from Paro",
+            "summary": "After breakfast we drive you to the airport for your flight home.",
+            "stops": [
+              {
+                "_key": "d8409fe3e1ed",
+                "name": "Breakfast at your hotel"
+              },
+              {
+                "_key": "2b8655abfdd0",
+                "name": "Transfer to Paro International Airport"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "inclusions": [
+      "Sustainable Development Fee (SDF)",
+      "Bhutan visa fee",
+      "Luxury vehicle with driver",
+      "English-speaking guide throughout",
+      "All meals, including packed lunches",
+      "Bottled water throughout",
+      "Hotels rated 3 stars and above",
+      "Local SIM card"
+    ],
+    "trekInclusions": [
+      "Park entrance fees and trekking permits",
+      "Experienced trekking guide",
+      "Chef and helper",
+      "Horses and horsemen to carry the gear",
+      "All meals, tea, coffee and snacks",
+      "Sleeping, dining and toilet tents",
+      "Insulated mats and sleeping bags",
+      "Medical kit"
+    ],
+    "exclusions": [
+      "International airfare",
+      "Monument entrance fees",
+      "Alcohol and other drinks",
+      "Personal expenses",
+      "Costs caused by events beyond our control"
+    ],
+    "goodToKnow": [
+      "The itinerary is flexible. We can shorten it, extend it or change the sightseeing days.",
+      "These treks go to high altitude. Tell us about any health conditions, and speak to your doctor before you book.",
+      "Nights at camp are cold. Bring warm layers, rain protection and boots you have already worn in.",
+      "We provide sleeping bags, but you are welcome to bring your own.",
+      "Walking times are estimates. Weather and trail conditions can change the plan."
+    ],
+    "gallery": [
+      {
+        "_key": "09ea20412e86",
+        "_type": "image",
+        "src": "/treks/ridge-camp.jpg",
+        "alt": "Blue tents at a mountain campsite"
+      },
+      {
+        "_key": "590409a8b673",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-b9da08dfa1182b15432e73d1822b7b8e2b38dc0a-3213x5712-jpg"
+        },
+        "alt": "Tiger’s Nest Monastery on its cliff"
+      }
+    ]
+  },
+  {
+    "_id": "tour-bumdra-trek",
+    "_type": "tour",
+    "title": "Bumdra Trek",
+    "slug": {
+      "_type": "slug",
+      "current": "bumdra-trek"
+    },
+    "category": "trekking",
+    "durationDays": 7,
+    "durationNights": 6,
+    "featured": false,
+    "published": true,
+    "summary": "One night camping by a cliff monastery, then a walk down to Tiger’s Nest from above.",
+    "coverImage": {
+      "_type": "image",
+      "src": "/treks/tigers-nest-evening.jpg",
+      "alt": "Tiger’s Nest Monastery framed by trees"
+    },
+    "description": [
+      {
+        "_key": "763a167a8986",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "97667538c9d1",
+            "_type": "span",
+            "marks": [],
+            "text": "If you have only a little time but want a night in the mountains, this is the one. You climb from Sangchoekor to Bumdra, the “Cliff of a Thousand Dakinis”, and camp beside its small monastery."
+          }
+        ]
+      },
+      {
+        "_key": "98919a3861e2",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "cb7d570798b1",
+            "_type": "span",
+            "marks": [],
+            "text": "Next morning you walk down to Tiger’s Nest from above. Before the trek, you visit Thimphu and Punakha."
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      "Camp beside Bumdra Monastery",
+      "Walk down to Tiger’s Nest from above",
+      "Only one night under canvas",
+      "Punakha Dzong and the Dochula Pass",
+      "A walk to the giant Buddha above Thimphu",
+      "A traditional hot stone bath"
+    ],
+    "destinations": [
+      "Thimphu",
+      "Punakha",
+      "Paro",
+      "Bumdra"
+    ],
+    "itineraries": [
+      {
+        "_key": "93bb98c80139",
+        "days": 7,
+        "nights": 6,
+        "plan": [
+          {
+            "_key": "b072c337638e",
+            "title": "Arrive in Paro, on to Thimphu",
+            "summary": "Your guide meets you at the airport. After lunch, follow the river to the capital.",
+            "stops": [
+              {
+                "_key": "c1498e03e99b",
+                "name": "Lunch in Paro town"
+              },
+              {
+                "_key": "c08fb73276c4",
+                "name": "Tachog Lhakhang and iron bridge",
+                "note": "A family temple reached by a traditional iron chain bridge"
+              }
+            ],
+            "drive": "About 1 hour",
+            "stay": "Hotel in Thimphu",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-8ef07d4d25412ab163f9c73ff9d1d066c2a80359-4032x2268-jpg"
+              },
+              "alt": "Paro valley and airport"
+            }
+          },
+          {
+            "_key": "b87420cbc0f9",
+            "title": "A day in Thimphu",
+            "summary": "Sightseeing with a warm-up walk to stretch your legs.",
+            "stops": [
+              {
+                "_key": "6fcf63160f55",
+                "name": "Memorial Chorten",
+                "note": "Where Thimphu’s residents come to pray and walk clockwise around the stupa"
+              },
+              {
+                "_key": "2f5a13bda604",
+                "name": "Takin Preserve",
+                "note": "See the takin, Bhutan’s national animal"
+              },
+              {
+                "_key": "0cd5298b151d",
+                "name": "Walk from Changangkha Lhakhang to Buddha Point",
+                "note": "About 3 hours on foot"
+              },
+              {
+                "_key": "86a9ef33c1c4",
+                "name": "Buddha Point (Kuensel Phodrang)",
+                "note": "A giant seated Buddha looking over the Thimphu valley"
+              },
+              {
+                "_key": "fad9d07e340f",
+                "name": "Craft bazaar",
+                "note": "Handmade goods from Bhutanese makers"
+              },
+              {
+                "_key": "98c1690ddadc",
+                "name": "Tashichho Dzong",
+                "note": "The seat of government and of the central monk body"
+              }
+            ],
+            "stay": "Hotel in Thimphu",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-3cd5e03d92bbb534800189e266d4d4f72ecac2dd-3024x4032-jpg"
+              },
+              "alt": "Tashichho Dzong in Thimphu"
+            }
+          },
+          {
+            "_key": "e01ae2d6416f",
+            "title": "Thimphu to Punakha",
+            "summary": "Over the Dochula Pass and down into the warm, green Punakha valley.",
+            "stops": [
+              {
+                "_key": "0603d33031f2",
+                "name": "Dochula Pass",
+                "note": "108 chortens, with Himalayan views on a clear day"
+              },
+              {
+                "_key": "9138b53fe7ff",
+                "name": "Chimi Lhakhang",
+                "note": "The fertility temple linked to Drukpa Kunley, the “Divine Madman”"
+              },
+              {
+                "_key": "40e2344af213",
+                "name": "Punakha Dzong",
+                "note": "One of Bhutan’s most beautiful dzongs, where two rivers meet"
+              }
+            ],
+            "drive": "About 2 hours",
+            "stay": "Hotel in Punakha",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-f3a983bb126a24fb5d47c96c9d3231525b44bdb1-5712x3213-jpg"
+              },
+              "alt": "Chimi Lhakhang in Punakha"
+            }
+          },
+          {
+            "_key": "65bf480620a4",
+            "title": "Punakha to Paro",
+            "summary": "Punakha’s sights in the morning, then the drive back west.",
+            "stops": [
+              {
+                "_key": "854fb2590dda",
+                "name": "Hike to Khamsum Yulley Chorten",
+                "note": "A walk up through the fields to a temple with wide valley views"
+              },
+              {
+                "_key": "c1a0e44943f2",
+                "name": "Punakha Suspension Bridge",
+                "note": "A long footbridge hung with prayer flags"
+              },
+              {
+                "_key": "4bcbbeb2313c",
+                "name": "National Museum",
+                "note": "Masks, thangka paintings and textiles from across Bhutan"
+              },
+              {
+                "_key": "a372180f0b68",
+                "name": "Rinpung Dzong",
+                "note": "Paro’s great fortress, home to monks and the valley’s administration"
+              }
+            ],
+            "drive": "About 3 hours",
+            "stay": "Hotel in Paro",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-02891fe16babb3bf1be37fe31c5818529cada452-3212x4494-jpg"
+              },
+              "alt": "Khamsum Yulley Chorten in Punakha"
+            }
+          },
+          {
+            "_key": "19e472877f21",
+            "title": "Trek day 1: up to Bumdra",
+            "summary": "Start from Sangchoekor temple and climb to a meadow camp below the cliff.",
+            "stops": [
+              {
+                "_key": "8ab07f4ead7c",
+                "name": "Sangchoekor temple",
+                "note": "The start of the trail"
+              },
+              {
+                "_key": "6052c1ef010b",
+                "name": "Bumdra Monastery",
+                "note": "The “Cliff of a Thousand Dakinis”"
+              },
+              {
+                "_key": "7950c5f3e99d",
+                "name": "Dinner at camp",
+                "note": "With views over the valley"
+              }
+            ],
+            "walk": "4 to 5 hours",
+            "stay": "Campsite at Bumdra",
+            "image": {
+              "_type": "image",
+              "src": "/treks/bumdra.jpg",
+              "alt": "Prayer flags and a small temple in the meadow at Bumdra"
+            }
+          },
+          {
+            "_key": "56fec6b85761",
+            "title": "Trek day 2: down to Tiger’s Nest",
+            "summary": "Walk down through the forest to Bhutan’s most famous monastery.",
+            "stops": [
+              {
+                "_key": "c5a5169e5a42",
+                "name": "Temples along the way"
+              },
+              {
+                "_key": "50c630c8a8df",
+                "name": "Tiger’s Nest (Paro Taktsang)",
+                "note": "Bhutan’s best-known monastery, built into the cliff face"
+              },
+              {
+                "_key": "484c8450d579",
+                "name": "Traditional hot stone bath",
+                "note": "River stones heated in a fire warm the water"
+              },
+              {
+                "_key": "ea15ca6bff0b",
+                "name": "Stroll through Paro town"
+              }
+            ],
+            "walk": "About 3 hours",
+            "stay": "Hotel in Paro",
+            "image": {
+              "_type": "image",
+              "asset": {
+                "_type": "reference",
+                "_ref": "image-b9da08dfa1182b15432e73d1822b7b8e2b38dc0a-3213x5712-jpg"
+              },
+              "alt": "Tiger’s Nest Monastery on its cliff"
+            }
+          },
+          {
+            "_key": "88a38bfae752",
+            "title": "Departure from Paro",
+            "summary": "After breakfast we drive you to the airport for your flight home.",
+            "stops": [
+              {
+                "_key": "41b29925303e",
+                "name": "Breakfast at your hotel"
+              },
+              {
+                "_key": "d0a013f021f0",
+                "name": "Transfer to Paro International Airport"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "inclusions": [
+      "Sustainable Development Fee (SDF)",
+      "Bhutan visa fee",
+      "Luxury vehicle with driver",
+      "English-speaking guide throughout",
+      "All meals, including packed lunches",
+      "Bottled water throughout",
+      "Hotels rated 3 stars and above",
+      "Local SIM card"
+    ],
+    "trekInclusions": [
+      "Park entrance fees and trekking permits",
+      "Experienced trekking guide",
+      "Chef and helper",
+      "Horses and horsemen to carry the gear",
+      "All meals, tea, coffee and snacks",
+      "Sleeping, dining and toilet tents",
+      "Insulated mats and sleeping bags",
+      "Medical kit"
+    ],
+    "exclusions": [
+      "International airfare",
+      "Monument entrance fees",
+      "Alcohol and other drinks",
+      "Personal expenses",
+      "Costs caused by events beyond our control"
+    ],
+    "goodToKnow": [
+      "The itinerary is flexible. We can shorten it, extend it or change the sightseeing days.",
+      "These treks go to high altitude. Tell us about any health conditions, and speak to your doctor before you book.",
+      "Nights at camp are cold. Bring warm layers, rain protection and boots you have already worn in.",
+      "We provide sleeping bags, but you are welcome to bring your own.",
+      "Walking times are estimates. Weather and trail conditions can change the plan."
+    ],
+    "gallery": [
+      {
+        "_key": "4c5ae6139dd2",
+        "_type": "image",
+        "src": "/treks/tigers-nest-evening.jpg",
+        "alt": "Tiger’s Nest Monastery framed by trees"
+      },
+      {
+        "_key": "8fbe25283378",
+        "_type": "image",
+        "src": "/treks/bumdra.jpg",
+        "alt": "Prayer flags and a small temple in the meadow at Bumdra"
+      },
+      {
+        "_key": "51d0f3548068",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-99e9a85c5133e200923384511efd1f66d384523a-4032x2268-jpg"
+        },
+        "alt": "Punakha Dzong with jacaranda trees in bloom"
+      },
+      {
+        "_key": "5c0500ae9532",
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-02891fe16babb3bf1be37fe31c5818529cada452-3212x4494-jpg"
+        },
+        "alt": "Khamsum Yulley Chorten in Punakha"
+      }
+    ]
+  }
+]

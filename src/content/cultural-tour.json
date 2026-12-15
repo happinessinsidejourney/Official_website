@@ -1,0 +1,837 @@
+{
+  "_id": "tour-bhutan-cultural-tour",
+  "_type": "tour",
+  "title": "Bhutan Cultural Tour",
+  "slug": {
+    "_type": "slug",
+    "current": "bhutan-cultural-tour"
+  },
+  "category": "cultural",
+  "durationDays": 5,
+  "durationNights": 4,
+  "featured": true,
+  "published": true,
+  "summary": "Fortresses, monasteries and everyday Bhutanese life, with the hike to Tiger’s Nest. Choose 5, 7 or 10 days.",
+  "coverImage": {
+    "_type": "image",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-99e9a85c5133e200923384511efd1f66d384523a-4032x2268-jpg"
+    },
+    "alt": "Punakha Dzong with jacaranda trees in bloom and its covered wooden bridge"
+  },
+  "description": [
+    {
+      "_key": "5e796e48332a",
+      "_type": "block",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_key": "6216f8a75fd5",
+          "_type": "span",
+          "marks": [],
+          "text": "In Bhutan, culture isn’t kept behind glass. Monks still study in the great dzongs, families still weave at home, and prayer flags still mark every high pass. This tour takes you into that daily life with a local guide beside you."
+        }
+      ]
+    },
+    {
+      "_key": "601ca99d55f0",
+      "_type": "block",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_key": "e993215bfdaa",
+          "_type": "span",
+          "marks": [],
+          "text": "Every version includes the sights people travel here for: Punakha Dzong, where two rivers meet, the 108 chortens of Dochula Pass, and the walk up to Tiger’s Nest, high on its cliff above Paro."
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    "Hike to Tiger’s Nest Monastery",
+    "Punakha Dzong, where two rivers meet",
+    "The 108 chortens of Dochula Pass",
+    "The giant Buddha above Thimphu",
+    "Chimi Lhakhang, the fertility temple",
+    "A traditional hot stone bath"
+  ],
+  "destinations": [
+    "Paro",
+    "Thimphu",
+    "Punakha",
+    "Gangtey (Phobjikha Valley)",
+    "Trongsa",
+    "Bumthang"
+  ],
+  "itineraries": [
+    {
+      "_key": "12c6fc06c99a",
+      "days": 5,
+      "nights": 4,
+      "tagline": "The essentials, for a first visit",
+      "route": [
+        "Paro",
+        "Thimphu",
+        "Punakha",
+        "Paro"
+      ],
+      "plan": [
+        {
+          "_key": "356a192b7913",
+          "title": "Arrive in Paro, on to Thimphu",
+          "summary": "Your guide meets you at the airport. See Paro’s fortress and museum, then follow the river to the capital.",
+          "stops": [
+            {
+              "_key": "da4b9237bacc",
+              "name": "Rinpung Dzong",
+              "note": "Paro’s great fortress, home to monks and the valley’s administration"
+            },
+            {
+              "_key": "77de68daecd8",
+              "name": "National Museum",
+              "note": "Masks, thangka paintings and textiles from across Bhutan"
+            },
+            {
+              "_key": "1b6453892473",
+              "name": "Tachog Lhakhang and iron bridge",
+              "note": "A family temple reached by a traditional iron chain bridge"
+            },
+            {
+              "_key": "ac3478d69a3c",
+              "name": "Centenary Farmers’ Market",
+              "note": "Local produce and everyday Thimphu life"
+            }
+          ],
+          "drive": "About 1 hour",
+          "stay": "Hotel in Thimphu"
+        },
+        {
+          "_key": "c1dfd96eea8c",
+          "title": "Thimphu to Punakha",
+          "summary": "A morning in the capital, then over a mountain pass to the warmer Punakha valley.",
+          "stops": [
+            {
+              "_key": "902ba3cda188",
+              "name": "Memorial Chorten",
+              "note": "Where Thimphu’s residents come to pray and walk clockwise around the stupa"
+            },
+            {
+              "_key": "fe5dbbcea5ce",
+              "name": "Buddha Point (Kuensel Phodrang)",
+              "note": "A giant seated Buddha looking over the Thimphu valley"
+            },
+            {
+              "_key": "0ade7c2cf97f",
+              "name": "Dochula Pass",
+              "note": "108 chortens, with Himalayan views on a clear day"
+            },
+            {
+              "_key": "b1d5781111d8",
+              "name": "Chimi Lhakhang",
+              "note": "The fertility temple linked to Drukpa Kunley, the “Divine Madman”"
+            }
+          ],
+          "drive": "About 2 hours",
+          "stay": "Hotel in Punakha"
+        },
+        {
+          "_key": "17ba0791499d",
+          "title": "Punakha to Paro",
+          "summary": "A morning walk and a magnificent dzong, then an evening of home cooking.",
+          "stops": [
+            {
+              "_key": "7b52009b64fd",
+              "name": "Hike to Khamsum Yulley Chorten",
+              "note": "A walk up through the fields to a temple with wide valley views"
+            },
+            {
+              "_key": "bd307a3ec329",
+              "name": "Punakha Dzong",
+              "note": "One of Bhutan’s most beautiful dzongs, where two rivers meet"
+            },
+            {
+              "_key": "fa35e192121e",
+              "name": "Punakha Suspension Bridge",
+              "note": "A long footbridge hung with prayer flags"
+            },
+            {
+              "_key": "f1abd670358e",
+              "name": "Bhutanese cooking experience",
+              "note": "Help prepare local dishes, then enjoy them"
+            }
+          ],
+          "drive": "About 3 hours",
+          "stay": "Hotel in Paro",
+          "image": {
+            "_type": "image",
+            "asset": {
+              "_type": "reference",
+              "_ref": "image-99e9a85c5133e200923384511efd1f66d384523a-4032x2268-jpg"
+            },
+            "alt": "Punakha Dzong with jacaranda trees in bloom and its covered wooden bridge"
+          }
+        },
+        {
+          "_key": "1574bddb75c7",
+          "title": "Tiger’s Nest",
+          "summary": "The highlight of most trips to Bhutan, with a well-earned soak afterwards.",
+          "stops": [
+            {
+              "_key": "0716d9708d32",
+              "name": "Hike to Tiger’s Nest (Paro Taktsang)",
+              "note": "Bhutan’s best-known monastery, built into the cliff face"
+            },
+            {
+              "_key": "9e6a55b6b456",
+              "name": "Traditional hot stone bath",
+              "note": "River stones heated in a fire warm the water, ideal after the hike"
+            }
+          ],
+          "stay": "Hotel in Paro",
+          "image": {
+            "_type": "image",
+            "asset": {
+              "_type": "reference",
+              "_ref": "image-b9da08dfa1182b15432e73d1822b7b8e2b38dc0a-3213x5712-jpg"
+            },
+            "alt": "Tiger's Nest Monastery on its cliff above the Paro valley"
+          }
+        },
+        {
+          "_key": "b3f0c7f6bb76",
+          "title": "Departure from Paro",
+          "summary": "After breakfast we drive you to the airport for your flight home.",
+          "stops": [
+            {
+              "_key": "91032ad7bbcb",
+              "name": "Breakfast at your hotel"
+            },
+            {
+              "_key": "472b07b9fcf2",
+              "name": "Transfer to Paro International Airport"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "8effee409c62",
+      "days": 7,
+      "nights": 6,
+      "tagline": "More time, plus the Phobjikha valley",
+      "route": [
+        "Paro",
+        "Thimphu",
+        "Punakha",
+        "Gangtey",
+        "Paro"
+      ],
+      "plan": [
+        {
+          "_key": "d435a6cdd786",
+          "title": "Arrive in Paro, on to Thimphu",
+          "summary": "Your guide meets you at the airport. Visit Paro’s fortress, then follow the river to the capital.",
+          "stops": [
+            {
+              "_key": "4d134bc07221",
+              "name": "Rinpung Dzong",
+              "note": "Paro’s great fortress, home to monks and the valley’s administration"
+            },
+            {
+              "_key": "f6e1126cedeb",
+              "name": "Tachog Lhakhang and iron bridge",
+              "note": "A family temple reached by a traditional iron chain bridge"
+            },
+            {
+              "_key": "887309d048be",
+              "name": "Gagyel Lhundrup Weaving Centre",
+              "note": "Watch weavers at work on traditional looms"
+            },
+            {
+              "_key": "bc33ea4e26e5",
+              "name": "Centenary Farmers’ Market",
+              "note": "Local produce and everyday Thimphu life"
+            }
+          ],
+          "drive": "About 1 hour",
+          "stay": "Hotel in Thimphu"
+        },
+        {
+          "_key": "0a57cb53ba59",
+          "title": "A full day in Thimphu",
+          "summary": "Sacred places, living crafts and the national animal, all around the capital.",
+          "stops": [
+            {
+              "_key": "7719a1c782a1",
+              "name": "Memorial Chorten",
+              "note": "Where Thimphu’s residents come to pray and walk clockwise around the stupa"
+            },
+            {
+              "_key": "22d200f8670d",
+              "name": "Buddha Point (Kuensel Phodrang)",
+              "note": "A giant seated Buddha looking over the Thimphu valley"
+            },
+            {
+              "_key": "632667547e7c",
+              "name": "Takin Preserve",
+              "note": "See the takin, Bhutan’s national animal"
+            },
+            {
+              "_key": "cb4e5208b4cd",
+              "name": "Bhutan Postal Museum",
+              "note": "Make a stamp with your own photo on it"
+            },
+            {
+              "_key": "b6692ea5df92",
+              "name": "School of traditional arts (Zorig Chusum)",
+              "note": "Students learning Bhutan’s thirteen traditional crafts"
+            },
+            {
+              "_key": "f1f836cb4ea6",
+              "name": "Jungshi Handmade Paper Factory",
+              "note": "How traditional Bhutanese paper is made"
+            },
+            {
+              "_key": "972a67c48192",
+              "name": "Tashichho Dzong",
+              "note": "The seat of government and of the central monk body"
+            }
+          ],
+          "stay": "Hotel in Thimphu"
+        },
+        {
+          "_key": "fc074d501302",
+          "title": "Thimphu to Punakha",
+          "summary": "Cross the Dochula Pass and drop into the warm, green Punakha valley.",
+          "stops": [
+            {
+              "_key": "cb7a1d775e80",
+              "name": "Dochula Pass",
+              "note": "108 chortens, with Himalayan views on a clear day"
+            },
+            {
+              "_key": "5b384ce32d8c",
+              "name": "Chimi Lhakhang",
+              "note": "The fertility temple linked to Drukpa Kunley, the “Divine Madman”"
+            },
+            {
+              "_key": "ca3512f4dfa9",
+              "name": "Punakha Dzong",
+              "note": "One of Bhutan’s most beautiful dzongs, where two rivers meet"
+            }
+          ],
+          "drive": "About 2 hours",
+          "stay": "Hotel in Punakha",
+          "image": {
+            "_type": "image",
+            "asset": {
+              "_type": "reference",
+              "_ref": "image-99e9a85c5133e200923384511efd1f66d384523a-4032x2268-jpg"
+            },
+            "alt": "Punakha Dzong with jacaranda trees in bloom and its covered wooden bridge"
+          }
+        },
+        {
+          "_key": "af3e133428b9",
+          "title": "Punakha to Gangtey",
+          "summary": "A morning walk and time with local nuns, then on to the wide Phobjikha valley.",
+          "stops": [
+            {
+              "_key": "761f22b2c159",
+              "name": "Hike to Khamsum Yulley Chorten",
+              "note": "A walk up through the fields to a temple with wide valley views"
+            },
+            {
+              "_key": "92cfceb39d57",
+              "name": "Punakha Suspension Bridge",
+              "note": "A long footbridge hung with prayer flags"
+            },
+            {
+              "_key": "0286dd552c9b",
+              "name": "Nunnery visit",
+              "note": "Meet the nuns and hear about their daily life"
+            },
+            {
+              "_key": "98fbc42faedc",
+              "name": "Farmhouse visit",
+              "note": "Meet a local family and see how they live"
+            }
+          ],
+          "stay": "Hotel in Gangtey",
+          "image": {
+            "_type": "image",
+            "asset": {
+              "_type": "reference",
+              "_ref": "image-02891fe16babb3bf1be37fe31c5818529cada452-3212x4494-jpg"
+            },
+            "alt": "Khamsum Yulley Namgyal Chorten in Punakha"
+          }
+        },
+        {
+          "_key": "fb644351560d",
+          "title": "Gangtey to Paro",
+          "summary": "Walk the valley in the morning before the drive back west.",
+          "stops": [
+            {
+              "_key": "fe2ef495a115",
+              "name": "Gangtey Nature Trail",
+              "note": "An easy, scenic walk through the Phobjikha valley"
+            },
+            {
+              "_key": "827bfc458708",
+              "name": "Gangtey Monastery",
+              "note": "A hilltop monastery above the valley"
+            },
+            {
+              "_key": "64e095fe763f",
+              "name": "Crane Observation Centre",
+              "note": "Learn about the black-necked cranes that winter here"
+            }
+          ],
+          "drive": "About 5 hours",
+          "stay": "Hotel in Paro"
+        },
+        {
+          "_key": "2e01e1746789",
+          "title": "Tiger’s Nest",
+          "summary": "The highlight of most trips to Bhutan, with a well-earned soak afterwards.",
+          "stops": [
+            {
+              "_key": "e1822db470e6",
+              "name": "Hike to Tiger’s Nest (Paro Taktsang)",
+              "note": "Bhutan’s best-known monastery, built into the cliff face"
+            },
+            {
+              "_key": "b7eb6c689c03",
+              "name": "Traditional hot stone bath",
+              "note": "River stones heated in a fire warm the water, ideal after the hike"
+            }
+          ],
+          "stay": "Hotel in Paro",
+          "image": {
+            "_type": "image",
+            "asset": {
+              "_type": "reference",
+              "_ref": "image-b9da08dfa1182b15432e73d1822b7b8e2b38dc0a-3213x5712-jpg"
+            },
+            "alt": "Tiger's Nest Monastery on its cliff above the Paro valley"
+          }
+        },
+        {
+          "_key": "a9334987ece7",
+          "title": "Departure from Paro",
+          "summary": "After breakfast we drive you to the airport for your flight home.",
+          "stops": [
+            {
+              "_key": "c5b76da3e608",
+              "name": "Breakfast at your hotel"
+            },
+            {
+              "_key": "80e28a51cbc2",
+              "name": "Transfer to Paro International Airport"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "a1422e6a1686",
+      "days": 10,
+      "nights": 9,
+      "tagline": "The full journey, east to Bumthang",
+      "route": [
+        "Paro",
+        "Thimphu",
+        "Gangtey",
+        "Bumthang",
+        "Punakha",
+        "Paro"
+      ],
+      "plan": [
+        {
+          "_key": "54ceb91256e8",
+          "title": "Arrive in Paro",
+          "summary": "A gentle first day among Paro’s oldest and most important sites.",
+          "stops": [
+            {
+              "_key": "9109c85a45b7",
+              "name": "National Museum",
+              "note": "Masks, thangka paintings and textiles from across Bhutan"
+            },
+            {
+              "_key": "667be543b022",
+              "name": "Rinpung Dzong",
+              "note": "Paro’s great fortress, home to monks and the valley’s administration"
+            },
+            {
+              "_key": "5a5b0f9b7d3f",
+              "name": "Kyichu Lhakhang",
+              "note": "One of the oldest temples in Bhutan"
+            },
+            {
+              "_key": "e6c3dd630428",
+              "name": "Drukgyel Dzong",
+              "note": "A historic fortress at the head of the valley"
+            }
+          ],
+          "stay": "Hotel in Paro"
+        },
+        {
+          "_key": "6c1e671f9af5",
+          "title": "Paro to Thimphu",
+          "summary": "Follow the river to the capital for temples, weaving and a craft market.",
+          "stops": [
+            {
+              "_key": "511a418e7259",
+              "name": "Tachog Lhakhang and iron bridge",
+              "note": "A family temple reached by a traditional iron chain bridge"
+            },
+            {
+              "_key": "a17554a0d2b1",
+              "name": "Gagyel Lhundrup Weaving Centre",
+              "note": "Watch weavers at work on traditional looms"
+            },
+            {
+              "_key": "c66c65175fec",
+              "name": "Changangkha Lhakhang",
+              "note": "A hillside temple where parents bring newborns to be blessed"
+            },
+            {
+              "_key": "2a459380709e",
+              "name": "Takin Preserve",
+              "note": "See the takin, Bhutan’s national animal"
+            },
+            {
+              "_key": "59129aacfb6c",
+              "name": "Thangtong Dewachen Nunnery",
+              "note": "A peaceful nunnery in the city"
+            },
+            {
+              "_key": "4d89d294cd4c",
+              "name": "Tashichho Dzong",
+              "note": "The seat of government and of the central monk body"
+            },
+            {
+              "_key": "b4c96d80854d",
+              "name": "Craft bazaar",
+              "note": "Handmade goods from Bhutanese makers"
+            }
+          ],
+          "drive": "About 1 hour",
+          "stay": "Hotel in Thimphu"
+        },
+        {
+          "_key": "a72b20062ec2",
+          "title": "A full day in Thimphu",
+          "summary": "A day for Bhutan’s arts: paper, textiles, painting and stamps.",
+          "stops": [
+            {
+              "_key": "b7103ca278a7",
+              "name": "Memorial Chorten",
+              "note": "Where Thimphu’s residents come to pray and walk clockwise around the stupa"
+            },
+            {
+              "_key": "d02560dd9d7d",
+              "name": "Buddha Point (Kuensel Phodrang)",
+              "note": "A giant seated Buddha looking over the Thimphu valley"
+            },
+            {
+              "_key": "c097638f92de",
+              "name": "Jungshi Handmade Paper Factory",
+              "note": "How traditional Bhutanese paper is made"
+            },
+            {
+              "_key": "35e995c107a7",
+              "name": "Royal Textile Academy",
+              "note": "Bhutan’s weaving traditions up close"
+            },
+            {
+              "_key": "1f1362ea41d1",
+              "name": "School of traditional arts (Zorig Chusum)",
+              "note": "Students learning Bhutan’s thirteen traditional crafts"
+            },
+            {
+              "_key": "450ddec8dd20",
+              "name": "Bhutan Postal Museum",
+              "note": "Make a stamp with your own photo on it"
+            },
+            {
+              "_key": "d54ad009d179",
+              "name": "Centenary Farmers’ Market",
+              "note": "Local produce and everyday Thimphu life"
+            }
+          ],
+          "stay": "Hotel in Thimphu"
+        },
+        {
+          "_key": "d321d6f7ccf9",
+          "title": "Thimphu to Gangtey",
+          "summary": "Over the Dochula Pass to the Phobjikha valley, and a night with local hosts.",
+          "stops": [
+            {
+              "_key": "eb4ac3033e8a",
+              "name": "Dochula Pass",
+              "note": "108 chortens, with Himalayan views on a clear day"
+            },
+            {
+              "_key": "b74f5ee94614",
+              "name": "Meditation caves",
+              "note": "A quiet stop near the pass"
+            },
+            {
+              "_key": "b888b29826bb",
+              "name": "Gangtey Monastery",
+              "note": "A hilltop monastery above the valley"
+            },
+            {
+              "_key": "1d513c0bcbe3",
+              "name": "Farmhouse visit",
+              "note": "Meet a local family and see how they live"
+            }
+          ],
+          "drive": "About 4 hours",
+          "stay": "Homestay in Gangtey"
+        },
+        {
+          "_key": "76546f9a641e",
+          "title": "Gangtey to Bumthang",
+          "summary": "A morning walk, then a beautiful drive into central Bhutan.",
+          "stops": [
+            {
+              "_key": "7d7116e23efe",
+              "name": "Gangtey Nature Trail",
+              "note": "An easy, scenic walk through the Phobjikha valley"
+            },
+            {
+              "_key": "be461a0cd1fd",
+              "name": "Crane Observation Centre",
+              "note": "Learn about the black-necked cranes that winter here"
+            },
+            {
+              "_key": "1352246e3327",
+              "name": "Trongsa viewpoint",
+              "note": "Your first sight of the great dzong across the gorge"
+            },
+            {
+              "_key": "3c26dffc8a2e",
+              "name": "Yathra Weaving Centre",
+              "note": "Bumthang’s patterned wool weaving"
+            }
+          ],
+          "drive": "About 5½ hours in two stages",
+          "stay": "Hotel in Bumthang"
+        },
+        {
+          "_key": "e62d7f1eb43d",
+          "title": "Bumthang, the spiritual heartland",
+          "summary": "Some of Bhutan’s most sacred temples, with a riverside picnic in between.",
+          "stops": [
+            {
+              "_key": "b37f6ddcefad",
+              "name": "Jambay Lhakhang",
+              "note": "One of the oldest temples in Bhutan"
+            },
+            {
+              "_key": "16b06bd9b738",
+              "name": "Kurjey Lhakhang",
+              "note": "Built where Guru Rinpoche is said to have meditated"
+            },
+            {
+              "_key": "2d0c8af807ef",
+              "name": "Tamzhing Lhakhang",
+              "note": "A temple founded by the saint Pema Lingpa"
+            },
+            {
+              "_key": "4cd66dfabbd9",
+              "name": "Picnic lunch by the river"
+            },
+            {
+              "_key": "8ee51caaa2c2",
+              "name": "Kenchosum Lhakhang"
+            },
+            {
+              "_key": "08a35293e09f",
+              "name": "Kharchu Dratshang",
+              "note": "A large monastic school"
+            },
+            {
+              "_key": "215bb47da8fa",
+              "name": "Stroll through town"
+            }
+          ],
+          "stay": "Hotel in Bumthang"
+        },
+        {
+          "_key": "8e63fd3e7779",
+          "title": "Bumthang to Punakha",
+          "summary": "Break the journey at Trongsa, then rest in the warmth of Punakha.",
+          "stops": [
+            {
+              "_key": "6fb84aed32fa",
+              "name": "Trongsa Dzong",
+              "note": "A vast fortress stepping down the hillside"
+            },
+            {
+              "_key": "812ed4562d32",
+              "name": "Trongsa museum",
+              "note": "The story of Bhutan’s kings, in an old watchtower"
+            }
+          ],
+          "drive": "About 6 hours",
+          "stay": "Hotel in Punakha",
+          "image": {
+            "_type": "image",
+            "asset": {
+              "_type": "reference",
+              "_ref": "image-b7d43360cea82a629122ed8ba890d384df2273dd-4032x3024-jpg"
+            },
+            "alt": "Trongsa Dzong on a forested hillside"
+          }
+        },
+        {
+          "_key": "31bd9b9f5f7b",
+          "title": "Punakha to Paro",
+          "summary": "Punakha’s best sights, then try the national sport.",
+          "stops": [
+            {
+              "_key": "9a79be611e02",
+              "name": "Punakha Dzong",
+              "note": "One of Bhutan’s most beautiful dzongs, where two rivers meet"
+            },
+            {
+              "_key": "310b86e0b62b",
+              "name": "Punakha Suspension Bridge",
+              "note": "A long footbridge hung with prayer flags"
+            },
+            {
+              "_key": "dbc0f0048544",
+              "name": "Chimi Lhakhang",
+              "note": "The fertility temple linked to Drukpa Kunley, the “Divine Madman”"
+            },
+            {
+              "_key": "c8306ae139ac",
+              "name": "Traditional archery",
+              "note": "Have a go at Bhutan’s national sport"
+            }
+          ],
+          "drive": "About 3 hours",
+          "stay": "Hotel in Paro",
+          "image": {
+            "_type": "image",
+            "asset": {
+              "_type": "reference",
+              "_ref": "image-99e9a85c5133e200923384511efd1f66d384523a-4032x2268-jpg"
+            },
+            "alt": "Punakha Dzong with jacaranda trees in bloom and its covered wooden bridge"
+          }
+        },
+        {
+          "_key": "934385f53d1b",
+          "title": "Tiger’s Nest",
+          "summary": "The highlight of most trips to Bhutan, with a well-earned soak afterwards.",
+          "stops": [
+            {
+              "_key": "78a8efcbaaa1",
+              "name": "Hike to Tiger’s Nest (Paro Taktsang)",
+              "note": "Bhutan’s best-known monastery, built into the cliff face"
+            },
+            {
+              "_key": "e114c448f4ab",
+              "name": "Traditional hot stone bath",
+              "note": "River stones heated in a fire warm the water, ideal after the hike"
+            }
+          ],
+          "stay": "Hotel in Paro",
+          "image": {
+            "_type": "image",
+            "asset": {
+              "_type": "reference",
+              "_ref": "image-b9da08dfa1182b15432e73d1822b7b8e2b38dc0a-3213x5712-jpg"
+            },
+            "alt": "Tiger's Nest Monastery on its cliff above the Paro valley"
+          }
+        },
+        {
+          "_key": "7224f997fc14",
+          "title": "Departure from Paro",
+          "summary": "After breakfast we drive you to the airport for your flight home.",
+          "stops": [
+            {
+              "_key": "524e05dc7723",
+              "name": "Breakfast at your hotel"
+            },
+            {
+              "_key": "17503a6b2326",
+              "name": "Transfer to Paro International Airport"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "inclusions": [
+    "Sustainable Development Fee (SDF)",
+    "Bhutan visa fee",
+    "Luxury vehicle with driver",
+    "English-speaking guide throughout",
+    "All meals, including packed lunches",
+    "Bottled water throughout",
+    "Hotels rated 3 stars and above",
+    "Local SIM card"
+  ],
+  "exclusions": [
+    "International airfare",
+    "Monument entrance fees",
+    "Alcohol and other drinks",
+    "Personal expenses",
+    "Costs caused by events beyond our control"
+  ],
+  "goodToKnow": [
+    "Every itinerary is flexible. We can shorten it, extend it or swap stops to suit you.",
+    "The Tiger’s Nest hike is uphill and takes most people half a day, so bring good walking shoes.",
+    "Cover your shoulders and knees when visiting dzongs and temples.",
+    "The Farmers’ Market is mainly a weekend market, so that stop depends on your dates.",
+    "Drive times are estimates. Weather and road conditions can change the order of the day."
+  ],
+  "gallery": [
+    {
+      "_key": "ecb7937db58e",
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-b9da08dfa1182b15432e73d1822b7b8e2b38dc0a-3213x5712-jpg"
+      },
+      "alt": "Tiger's Nest Monastery on its cliff above the Paro valley"
+    },
+    {
+      "_key": "efa6e44dfa01",
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-99e9a85c5133e200923384511efd1f66d384523a-4032x2268-jpg"
+      },
+      "alt": "Punakha Dzong with jacaranda trees in bloom and its covered wooden bridge"
+    },
+    {
+      "_key": "683e725c03a8",
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-02891fe16babb3bf1be37fe31c5818529cada452-3212x4494-jpg"
+      },
+      "alt": "Khamsum Yulley Namgyal Chorten in Punakha"
+    },
+    {
+      "_key": "d0e2dbb0bac1",
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-b7d43360cea82a629122ed8ba890d384df2273dd-4032x3024-jpg"
+      },
+      "alt": "Trongsa Dzong on a forested hillside"
+    }
+  ]
+}
