@@ -5,7 +5,7 @@ import type { About } from "@/lib/types";
 import { Photo } from "@/components/Photo";
 import { PageHeader } from "@/components/PageHeader";
 import { Section } from "@/components/Section";
-import { PortableBody } from "@/components/PortableBody";
+import { Icon } from "@/components/Icons";
 import { imageSrc } from "@/lib/utils";
 
 export const metadata: Metadata = { title: "About Us" };
@@ -28,29 +28,54 @@ export default async function AboutPage() {
       >
         <div className="grid gap-12 lg:grid-cols-2 items-start">
           <div>
-            {about?.story ? (
-              <PortableBody value={about.story} />
-            ) : (
-              <>
-                <p className="text-brand-700/85 leading-relaxed">
-                  Happiness Inside Journey is a Bhutanese-owned travel company specialising in
-                  cultural, spiritual and trekking experiences across the Kingdom of Bhutan. We
-                  design each journey as if it were our own — thoughtful, unhurried, and rooted in
-                  local life.
-                </p>
-                <p className="mt-4 text-brand-700/85 leading-relaxed">
-                  From private audiences with monks to quiet walks through rice-terraced valleys,
-                  we help travellers see Bhutan beyond the postcard — the Bhutan we grew up in.
-                </p>
-              </>
-            )}
+            <p className="text-brand-700/85 leading-relaxed">
+              Happiness Inside Journey is a locally owned and operated travel company based in Thimphu,
+              the capital city of Bhutan. We are officially licensed by the Department of Tourism under
+              the Ministry of Economic Affairs, Royal Government of Bhutan.
+            </p>
+            <p className="mt-4 text-brand-700/85 leading-relaxed">
+              Our mission is to provide our guests with unique, authentic, and unforgettable travel
+              experiences through thoughtfully designed and personalized itineraries tailored to their
+              individual interests, needs, and preferences.
+            </p>
+            <p className="mt-4 text-brand-700/85 leading-relaxed">
+              We specialize in a diverse range of travel experiences, including Cultural Tours, Luxury Tours,
+              Trekking Adventures, Honeymoon Tours, Nature Exploration, Mindfulness Retreats, and Photography
+              Tours. As a local tour operator, we possess extensive knowledge of Bhutan and regularly explore
+              and assess destinations, attractions, and tourism facilities to ensure the quality, comfort, and
+              reliability of every journey we organize.
+            </p>
+            <p className="mt-4 text-brand-700/85 leading-relaxed">
+              We provide comprehensive travel arrangements, including Bhutanese visa assistance, flight
+              bookings, hotel and accommodation reservations, and transportation throughout the country.
+              Our goal is to ensure a smooth, comfortable, and hassle-free travel experience from arrival
+              to departure.
+            </p>
+            <p className="mt-4 text-brand-700/85 leading-relaxed">
+              Bhutan is a truly remarkable destination, blessed with breathtaking natural landscapes, a rich
+              cultural heritage, ancient traditions, and warm hospitality. Our tour packages are thoughtfully
+              designed to offer complete and worry-free travel experiences, covering meals, accommodation,
+              monument and sightseeing entrance fees, transportation, and all essential travel arrangements.
+            </p>
+            <p className="mt-4 text-brand-700/85 leading-relaxed">
+              At Happiness Inside Journey, we are dedicated to delivering exceptional customer service and
+              maintaining the highest standards of quality through seamless, personalized, and professionally
+              organized private tours. Your comfort, satisfaction, and happiness are always our top priorities.
+            </p>
+            <p className="mt-4 text-brand-700/85 leading-relaxed">
+              Join us on an unforgettable journey to discover the extraordinary culture, pristine natural beauty,
+              and timeless traditions of Bhutan. Let us take care of every detail while you immerse yourself in
+              the wonders of our beautiful kingdom and create memories that will last a lifetime.
+            </p>
+            <p className="mt-4 font-semibold text-brand-900">
+              Happiness Inside Journey – Discover Bhutan, Experience Happiness!
+            </p>
           </div>
           <div className="grid gap-6">
             <div className="rounded-2xl bg-brand-50 p-7">
               <h3 className="font-display text-2xl text-brand-900">Our Mission</h3>
               <p className="mt-3 text-brand-700/85 leading-relaxed">
-                {about?.mission ||
-                  "To share Bhutan's living culture with the world responsibly — supporting local communities, preserving traditions and leaving each traveller a little more present."}
+                To provide our guests with unique, authentic, and unforgettable travel experiences through thoughtfully designed and personalized itineraries tailored to their individual interests, needs, and preferences.
               </p>
             </div>
             <div className="rounded-2xl bg-saffron-50 p-7">
@@ -60,6 +85,31 @@ export default async function AboutPage() {
                   "A Bhutan that welcomes the world on its own terms — and travellers who leave as friends of the kingdom."}
               </p>
             </div>
+          </div>
+        </div>
+      </Section>
+
+      <Section title="Why Travel with Us?" center>
+        <div className="grid grid-cols-2 gap-8 lg:grid-cols-4">
+          <div className="text-center">
+            <Icon name="mountain" strokeWidth={1.3} className="mx-auto h-12 w-12 text-brand-900" />
+            <h3 className="mt-4 font-display text-xl text-brand-900">Expertly Curated Tours</h3>
+            <p className="mt-2 text-sm text-brand-700/80">Travel with confidence</p>
+          </div>
+          <div className="text-center">
+            <Icon name="lotus" strokeWidth={1.3} className="mx-auto h-12 w-12 text-saffron-500" />
+            <h3 className="mt-4 font-display text-xl text-brand-900">Authentic Experiences</h3>
+            <p className="mt-2 text-sm text-brand-700/80">Feel the real Bhutan</p>
+          </div>
+          <div className="text-center">
+            <Icon name="shield" strokeWidth={1.3} className="mx-auto h-12 w-12 text-brand-900" />
+            <h3 className="mt-4 font-display text-xl text-brand-900">Safe & Reliable</h3>
+            <p className="mt-2 text-sm text-brand-700/80">Your safety, our priority</p>
+          </div>
+          <div className="text-center">
+            <Icon name="heart" strokeWidth={1.3} className="mx-auto h-12 w-12 text-saffron-500" />
+            <h3 className="mt-4 font-display text-xl text-brand-900">Personalized Service</h3>
+            <p className="mt-2 text-sm text-brand-700/80">Tailored just for you</p>
           </div>
         </div>
       </Section>

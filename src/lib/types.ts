@@ -163,6 +163,18 @@ export interface About {
 export interface TravelInfo {
   heading?: string;
   heroImage?: SanityImage;
+  visaGuide?: {
+    subtitle?: string;
+    overview?: { value?: string; label?: string }[];
+    feesSubtitle?: string;
+    fees?: { title?: string; value?: string; description?: string }[];
+    steps?: { title?: string; description?: string }[];
+    documents?: string[];
+    regionalNote?: string;
+    regionalEntry?: { country?: string; details?: string }[];
+    helpTitle?: string;
+    helpText?: string;
+  };
   sections?: { title: string; icon?: string; body?: PortableTextBlock[] }[];
   faqs?: { _id: string; question: string; answer: string; order?: number }[];
 }

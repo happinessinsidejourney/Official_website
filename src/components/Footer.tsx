@@ -9,7 +9,6 @@ type FooterLink = { href: string; label: string };
 
 const INFORMATION: FooterLink[] = [
   { href: "/travel-info", label: "Travel Info" },
-  { href: "https://web.abto.org.bt/festivals", label: "Festival Calendar" },
   { href: "/tours", label: "Tours" },
 ];
 

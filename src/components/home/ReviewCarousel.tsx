@@ -8,13 +8,17 @@ import type { Testimonial } from "@/lib/types";
 
 export function ReviewCarousel({ reviews }: { reviews: Testimonial[] }) {
   const track = useRef<HTMLUListElement>(null);
-  const [can, setCan] = useState({ back: false, next: false });
+  const [can, setCan] = useState({ back: true, next: true });
 
   const update = useCallback(() => {
     const el = track.current;
     if (!el) return;
-    setCan({ back: el.scrollLeft > 4, next: el.scrollLeft + el.clientWidth < el.scrollWidth - 4 });
-  }, []);
+    if (reviews.length > 1) {
+      setCan({ back: true, next: true });
+    } else {
+      setCan({ back: el.scrollLeft > 4, next: el.scrollLeft + el.clientWidth < el.scrollWidth - 4 });
+    }
+  }, [reviews.length]);
 
   useEffect(() => {
     update();
@@ -22,18 +26,31 @@ export function ReviewCarousel({ reviews }: { reviews: Testimonial[] }) {
     return () => window.removeEventListener("resize", update);
   }, [update, reviews.length]);
 
-  function move(direction: 1 | -1) {
+  const move = useCallback((direction: 1 | -1) => {
     const el = track.current;
-    const card = el?.querySelector("li");
-    if (!el || !card) return;
-    el.scrollBy({ left: direction * (card.offsetWidth + 24), behavior: "smooth" });
-  }
+    const cards = el?.children as HTMLCollectionOf<HTMLElement> | undefined;
+    if (!el || !cards || cards.length < 2) return;
+    const step = cards[1].offsetLeft - cards[0].offsetLeft;
+    const lap = cards[Math.floor(cards.length / 2)].offsetLeft - cards[0].offsetLeft;
+    if (direction === 1 && el.scrollLeft >= lap - 4) el.scrollTo({ left: el.scrollLeft - lap, behavior: "instant" });
+    if (direction === -1 && el.scrollLeft <= 4) el.scrollTo({ left: el.scrollLeft + lap, behavior: "instant" });
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.scrollBy({ left: direction * step, behavior: reducedMotion ? "instant" : "smooth" });
+  }, []);
+
+  useEffect(() => {
+    if (reviews.length < 2) return;
+    const interval = window.setInterval(() => move(1), 5000);
+    return () => window.clearInterval(interval);
+  }, [move, reviews.length]);
+
+  const displayedReviews = reviews.length > 1 ? [...reviews, ...reviews] : reviews;
 
   return (
     <div className="relative">
       <ul ref={track} onScroll={update} className="flex snap-x snap-mandatory items-start gap-6 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-        {reviews.map((r) => (
-          <li key={r._id} className="w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-3rem)/3)]">
+        {displayedReviews.map((r, i) => (
+          <li key={`${r._id}-${i}`} aria-hidden={i >= reviews.length || undefined} className="w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-3rem)/3)]">
             <ReviewCard r={r} />
           </li>
         ))}

@@ -24,6 +24,7 @@ export const aboutQuery = groq`*[_type == "about"][0]{
 
 export const travelInfoQuery = groq`*[_type == "travelInfo"][0]{
   heading, heroImage,
+  visaGuide{ subtitle, overview[]{ value, label }, feesSubtitle, fees[]{ title, value, description }, steps[]{ title, description }, documents, regionalNote, regionalEntry[]{ country, details }, helpTitle, helpText },
   sections[]{ title, icon, body },
   "faqs": faqs[]->{ _id, question, answer, order } | order(order asc)
 }`;

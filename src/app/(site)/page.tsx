@@ -9,8 +9,9 @@ import { Icon, type IconName } from "@/components/Icons";
 import { PortableBody } from "@/components/PortableBody";
 import { DestinationRow } from "@/components/home/DestinationRow";
 import { Reviews } from "@/components/home/Reviews";
+import { TourPackages } from "@/components/home/TourPackages";
 import { WhatsAppLink } from "@/components/WhatsAppLink";
-import { formatDuration, imageSrc } from "@/lib/utils";
+import { imageSrc } from "@/lib/utils";
 
 const DEFAULT_WHY: { icon: IconName; title: string; description: string; tone: string }[] = [
   { icon: "mountain", title: "Expertly Curated Tours", description: "Travel with confidence", tone: "text-brand-900" },
@@ -37,7 +38,6 @@ export default async function HomePage() {
   ]);
 
   const slides = home?.heroSlides ?? [];
-  const featured = (home?.featuredTours?.length ? home.featuredTours : tours).slice(0, 3);
   const destinations = (home?.popularDestinations?.length ? home.popularDestinations : DEFAULT_DESTINATIONS).map((d) => {
     const name = d.name.trim();
     // Borrow a banner photo of the same place when the destination has none of its own.
@@ -98,11 +98,7 @@ export default async function HomePage() {
             <p className="mt-4 text-lg text-brand-800">From cultural tours to nature adventures, we offer a range of travel experiences.</p>
             <Link href="/tours" className="btn-primary mt-6">View All Tours <Icon name="arrow" className="ml-2 h-4 w-4" /></Link>
           </div>
-          <div className="grid gap-5 sm:grid-cols-3">
-            {featured.map((t) => (
-              <PackageCard key={t._id} title={t.title} duration={formatDuration(t) || "Flexible"} href={`/tours/${t.slug.current}`} img={imageSrc(t.coverImage, 800, 960)} />
-            ))}
-          </div>
+          <TourPackages tours={tours} />
         </div>
         <Wave className="text-brand-950" />
       </section>
@@ -155,20 +151,6 @@ function WhyItem({ icon, title, description }: { icon: React.ReactNode; title: s
       <h3 className="mt-3 text-lg font-semibold text-brand-900 xl:text-xl">{title}</h3>
       {description && <p className="mt-1 text-brand-700">{description}</p>}
     </li>
-  );
-}
-
-function PackageCard({ title, duration, href, img }: { title: string; duration: string | null; href: string; img?: string }) {
-  return (
-    <Link href={href} className="group overflow-hidden rounded-2xl bg-white p-1.5 shadow-soft transition hover:-translate-y-1 hover:shadow-xl">
-      <span className="relative block aspect-[5/6] overflow-hidden rounded-xl bg-gradient-to-br from-brand-300 to-brand-700">
-        {img && <Photo src={img} alt="" fill sizes="(min-width:640px) 33vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />}
-      </span>
-      <span className="block px-3 py-5 text-center">
-        <span className="block text-xl font-semibold leading-snug text-brand-900">{title}</span>
-        {duration && <span className="mt-1 block text-lg text-brand-700">{duration}</span>}
-      </span>
-    </Link>
   );
 }
 
